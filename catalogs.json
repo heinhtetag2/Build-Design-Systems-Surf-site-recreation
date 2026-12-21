@@ -1,0 +1,1118 @@
+{
+  "products": [
+    {
+      "href": "/products/color-foundation",
+      "label": "Color Foundation token panel: a blue-400 value mapped to the bg.intent.accent role System"
+    },
+    {
+      "href": "/products/typography-foundation",
+      "label": "Typography Foundation token panel: Display style mapped to font, weight, and size tokens System"
+    },
+    {
+      "href": "/products/ai-ready-roadmap",
+      "label": "AI readiness criteria for design systems"
+    },
+    {
+      "href": "/products/design-agents",
+      "label": "View product"
+    },
+    {
+      "href": "/products/design-system-goals",
+      "label": "Design System Goals Framework"
+    },
+    {
+      "href": "/products/spacing-foundation",
+      "label": "Spacing Foundation System"
+    },
+    {
+      "href": "/products/layout-foundation",
+      "label": "Layout Foundation System"
+    },
+    {
+      "href": "/products/radius-foundation",
+      "label": "Radius Foundation System"
+    },
+    {
+      "href": "/products/border-foundation",
+      "label": "Border Foundation System"
+    },
+    {
+      "href": "/products/elevation-foundation",
+      "label": "Elevation Foundation System"
+    },
+    {
+      "href": "/products/motion-foundation",
+      "label": "Motion Foundation System"
+    },
+    {
+      "href": "/products/typography-audit",
+      "label": "Typography System Audit"
+    }
+  ],
+  "design-systems": [
+    {
+      "href": "/design-systems/apple",
+      "label": "Apple HIG"
+    },
+    {
+      "href": "/design-systems/google",
+      "label": "Google Material"
+    },
+    {
+      "href": "/design-systems/microsoft",
+      "label": "Microsoft Fluent"
+    },
+    {
+      "href": "/design-systems/aalto-university",
+      "label": "Aalto University Design System D: 9 / C: 34 Storybook Aalto University Design System D: 9 / C: 34"
+    },
+    {
+      "href": "/design-systems/adobe",
+      "label": "Adobe Spectrum D: 18 / C: 37 Repository Storybook Adobe Spectrum D: 18 / C: 37"
+    },
+    {
+      "href": "/design-systems/alaskaairlines",
+      "label": "Alaska Airlines Auro D: 6 / C: 23 Alaska Airlines Auro D: 6 / C: 23"
+    },
+    {
+      "href": "/design-systems/amazon",
+      "label": "Amazon Cloudscape D: 16 / C: 32 Figma Repository Amazon Cloudscape D: 16 / C: 32"
+    },
+    {
+      "href": "/design-systems/ant-group",
+      "label": "Ant Group Ant Design D: 12 / C: 33 Repository Ant Group Ant Design D: 12 / C: 33"
+    },
+    {
+      "href": "/design-systems/arbetsformedlingen",
+      "label": "Arbetsförmedlingen Design System D: 14 / C: 33 Figma Repository Storybook Arbetsförmedlingen Design System D: 14 / C: 33"
+    },
+    {
+      "href": "/design-systems/atlassian",
+      "label": "Atlassian Design System D: 14 / C: 35 Figma Repository Storybook Atlassian Design System D: 14 / C: 35"
+    },
+    {
+      "href": "/design-systems/audi",
+      "label": "Audi Design System D: 8 / C: 23 Audi Design System D: 8 / C: 23"
+    },
+    {
+      "href": "/design-systems/australiangov",
+      "label": "Australian Gov Agriculture D: 12 / C: 34 Repository Australian Gov Agriculture D: 12 / C: 34"
+    },
+    {
+      "href": "/design-systems/aviva",
+      "label": "Aviva Design System D: 6 / C: 31 Aviva Design System D: 6 / C: 31"
+    },
+    {
+      "href": "/design-systems/basis",
+      "label": "Basis Design System D: 16 / C: 31 Storybook Basis Design System D: 16 / C: 31"
+    },
+    {
+      "href": "/design-systems/bbc",
+      "label": "BBC Design System D: 7 / C: 10 Repository Storybook BBC Design System D: 7 / C: 10"
+    },
+    {
+      "href": "/design-systems/biings",
+      "label": "Biings Design System D: 5 / C: 19 Biings Design System D: 5 / C: 19"
+    },
+    {
+      "href": "/design-systems/brainly",
+      "label": "Brainly Pencil D: 14 / C: 10 Figma Storybook Brainly Pencil D: 14 / C: 10"
+    },
+    {
+      "href": "/design-systems/carrefour",
+      "label": "Carrefour Marcel D: 13 / C: 30 Carrefour Marcel D: 13 / C: 30"
+    },
+    {
+      "href": "/design-systems/cashapp",
+      "label": "Cash App Design System D: 5 / C: 0 Cash App Design System D: 5 / C: 0"
+    },
+    {
+      "href": "/design-systems/cms",
+      "label": "CMS Design System D: 11 / C: 23 Repository Storybook CMS Design System D: 11 / C: 23"
+    },
+    {
+      "href": "/design-systems/datadog",
+      "label": "Datadog Druids D: 10 / C: 38 Figma Datadog Druids D: 10 / C: 38"
+    },
+    {
+      "href": "/design-systems/dell",
+      "label": "Dell Design System D: 11 / C: 34 Storybook Dell Design System D: 11 / C: 34"
+    },
+    {
+      "href": "/design-systems/denmark",
+      "label": "Denmark Design System D: 12 / C: 25 Figma Repository Denmark Design System D: 12 / C: 25"
+    },
+    {
+      "href": "/design-systems/docplanner",
+      "label": "Docplanner Watson D: 10 / C: 31 Repository Docplanner Watson D: 10 / C: 31"
+    },
+    {
+      "href": "/design-systems/ebay",
+      "label": "eBay Evo D: 16 / C: 32 Figma Repository Storybook eBay Evo D: 16 / C: 32"
+    },
+    {
+      "href": "/design-systems/elastic",
+      "label": "Elastic Design System D: 12 / C: 37 Figma Repository Elastic Design System D: 12 / C: 37"
+    },
+    {
+      "href": "/design-systems/elisa",
+      "label": "Elisa Design System D: 10 / C: 30 Storybook Elisa Design System D: 10 / C: 30"
+    },
+    {
+      "href": "/design-systems/esri",
+      "label": "Esri Calcite D: 9 / C: 35 Figma Repository Esri Calcite D: 9 / C: 35"
+    },
+    {
+      "href": "/design-systems/generalelectric",
+      "label": "General Electric Edison D: 12 / C: 33 General Electric Edison D: 12 / C: 33"
+    },
+    {
+      "href": "/design-systems/github",
+      "label": "GitHub Primer D: 12 / C: 32 Figma Repository Storybook GitHub Primer D: 12 / C: 32"
+    },
+    {
+      "href": "/design-systems/gitlab",
+      "label": "GitLab Pajamas D: 19 / C: 34 Figma Repository Storybook GitLab Pajamas D: 19 / C: 34"
+    },
+    {
+      "href": "/design-systems/govuk",
+      "label": "GOV.UK Design System D: 12 / C: 18 Repository Storybook GOV.UK Design System D: 12 / C: 18"
+    },
+    {
+      "href": "/design-systems/helsinki",
+      "label": "Helsinki Design System D: 12 / C: 25 Figma Repository Storybook Helsinki Design System D: 12 / C: 25"
+    },
+    {
+      "href": "/design-systems/ibm",
+      "label": "IBM Carbon D: 14 / C: 31 Figma Repository Storybook IBM Carbon D: 14 / C: 31"
+    },
+    {
+      "href": "/design-systems/ideagen",
+      "label": "Ideagen Helix D: 10 / C: 27 Ideagen Helix D: 10 / C: 27"
+    },
+    {
+      "href": "/design-systems/inps",
+      "label": "INPS Sirio D: 13 / C: 24 Figma Repository INPS Sirio D: 13 / C: 24"
+    },
+    {
+      "href": "/design-systems/kajabi",
+      "label": "Kajabi Sage D: 5 / C: 33 Repository Storybook Kajabi Sage D: 5 / C: 33"
+    },
+    {
+      "href": "/design-systems/kiwicom",
+      "label": "Kiwicom Orbit D: 16 / C: 33 Figma Repository Storybook Kiwicom Orbit D: 16 / C: 33"
+    },
+    {
+      "href": "/design-systems/lemon-squeezy",
+      "label": "Lemon Squeezy Wedges D: 4 / C: 20 Figma Repository Lemon Squeezy Wedges D: 4 / C: 20"
+    },
+    {
+      "href": "/design-systems/line",
+      "label": "Line Design System D: 7 / C: 25 Line Design System D: 7 / C: 25"
+    },
+    {
+      "href": "/design-systems/localtapiola",
+      "label": "LocalTapiola Duet D: 12 / C: 33 Repository LocalTapiola Duet D: 12 / C: 33"
+    },
+    {
+      "href": "/design-systems/maersk",
+      "label": "Maersk Design System D: 13 / C: 36 Maersk Design System D: 13 / C: 36"
+    },
+    {
+      "href": "/design-systems/astryx",
+      "label": "Meta Astryx D: 15 / C: 40 Repository Meta Astryx D: 15 / C: 40"
+    },
+    {
+      "href": "/design-systems/michelin",
+      "label": "Michelin Motion D: 12 / C: 26 Repository Michelin Motion D: 12 / C: 26"
+    },
+    {
+      "href": "/design-systems/mondaycom",
+      "label": "Monday.com Vibe D: 11 / C: 31 Figma Repository Storybook Monday.com Vibe D: 11 / C: 31"
+    },
+    {
+      "href": "/design-systems/mongodb",
+      "label": "MongoDB LeafyGreen D: 8 / C: 28 Repository Storybook MongoDB LeafyGreen D: 8 / C: 28"
+    },
+    {
+      "href": "/design-systems/morningstar",
+      "label": "Morningstar Design System D: 11 / C: 31 Morningstar Design System D: 11 / C: 31"
+    },
+    {
+      "href": "/design-systems/motorway",
+      "label": "Motorway Highway Code D: 10 / C: 18 Storybook Motorway Highway Code D: 10 / C: 18"
+    },
+    {
+      "href": "/design-systems/mozilla",
+      "label": "Mozilla Protocol D: 6 / C: 18 Repository Mozilla Protocol D: 6 / C: 18"
+    },
+    {
+      "href": "/design-systems/nordhealth",
+      "label": "Nordhealth Design System D: 10 / C: 32 Repository Nordhealth Design System D: 10 / C: 32"
+    },
+    {
+      "href": "/design-systems/ns-dutch-railways",
+      "label": "NS Tractie D: 12 / C: 37 Storybook NS Tractie D: 12 / C: 37"
+    },
+    {
+      "href": "/design-systems/nsw",
+      "label": "NSW Design System D: 7 / C: 22 Figma Repository NSW Design System D: 7 / C: 22"
+    },
+    {
+      "href": "/design-systems/nysds",
+      "label": "NYS Design System D: 9 / C: 18 Figma Repository NYS Design System D: 9 / C: 18"
+    },
+    {
+      "href": "/design-systems/ontario",
+      "label": "Ontario Design System D: 5 / C: 18 Repository Ontario Design System D: 5 / C: 18"
+    },
+    {
+      "href": "/design-systems/orange",
+      "label": "Orange Design System D: 12 / C: 26 Repository Orange Design System D: 12 / C: 26"
+    },
+    {
+      "href": "/design-systems/palantir",
+      "label": "Palantir Blueprint D: 6 / C: 32 Repository Palantir Blueprint D: 6 / C: 32"
+    },
+    {
+      "href": "/design-systems/pluralsight",
+      "label": "Pluralsight Design System D: 7 / C: 33 Repository Pluralsight Design System D: 7 / C: 33"
+    },
+    {
+      "href": "/design-systems/porsche",
+      "label": "Porsche Design System D: 12 / C: 25 Figma Repository Porsche Design System D: 12 / C: 25"
+    },
+    {
+      "href": "/design-systems/power",
+      "label": "Power Playbook D: 10 / C: 25 Figma Repository Power Playbook D: 10 / C: 25"
+    },
+    {
+      "href": "/design-systems/razorpay",
+      "label": "Razorpay Blade D: 10 / C: 29 Figma Repository Razorpay Blade D: 10 / C: 29"
+    },
+    {
+      "href": "/design-systems/redhat",
+      "label": "Red Hat PatternFly D: 11 / C: 41 Repository Red Hat PatternFly D: 11 / C: 41"
+    },
+    {
+      "href": "/design-systems/rei",
+      "label": "Rei Cedar D: 16 / C: 22 Figma Repository Rei Cedar D: 16 / C: 22"
+    },
+    {
+      "href": "/design-systems/salesforce",
+      "label": "Salesforce Lightning D: 18 / C: 33 Figma Repository Storybook Salesforce Lightning D: 18 / C: 33"
+    },
+    {
+      "href": "/design-systems/samsung",
+      "label": "Samsung One UI D: 9 / C: 8 Samsung One UI D: 9 / C: 8"
+    },
+    {
+      "href": "/design-systems/sap",
+      "label": "SAP Fiori D: 14 / C: 34 Figma Repository SAP Fiori D: 14 / C: 34"
+    },
+    {
+      "href": "/design-systems/seek",
+      "label": "Seek Braid D: 5 / C: 24 Repository Seek Braid D: 5 / C: 24"
+    },
+    {
+      "href": "/design-systems/segment",
+      "label": "Segment Evergreen D: 10 / C: 24 Figma Repository Segment Evergreen D: 10 / C: 24"
+    },
+    {
+      "href": "/design-systems/servicenow",
+      "label": "ServiceNow Horizon D: 14 / C: 26 Figma ServiceNow Horizon D: 14 / C: 26"
+    },
+    {
+      "href": "/design-systems/shopify",
+      "label": "Shopify Polaris D: 18 / C: 36 Figma Repository Shopify Polaris D: 18 / C: 36"
+    },
+    {
+      "href": "/design-systems/sigma",
+      "label": "Sigma Design System D: 7 / C: 21 Figma Sigma Design System D: 7 / C: 21"
+    },
+    {
+      "href": "/design-systems/skoda",
+      "label": "Skoda Flow D: 9 / C: 21 Storybook Skoda Flow D: 9 / C: 21"
+    },
+    {
+      "href": "/design-systems/sproutsocial",
+      "label": "Sprout Social Seeds D: 13 / C: 29 Repository Sprout Social Seeds D: 13 / C: 29"
+    },
+    {
+      "href": "/design-systems/sumup",
+      "label": "SumUp Circuit D: 6 / C: 26 Repository Storybook SumUp Circuit D: 6 / C: 26"
+    },
+    {
+      "href": "/design-systems/sunrise",
+      "label": "Sunrise Solar D: 8 / C: 27 Sunrise Solar D: 8 / C: 27"
+    },
+    {
+      "href": "/design-systems/tailwind",
+      "label": "Tailwind Framework D: 11 / C: 27 Figma Repository Tailwind Framework D: 11 / C: 27"
+    },
+    {
+      "href": "/design-systems/teamleader",
+      "label": "Teamleader Ahoy D: 13 / C: 24 Figma Repository Storybook Teamleader Ahoy D: 13 / C: 24"
+    },
+    {
+      "href": "/design-systems/thumbtack",
+      "label": "Thumbtack Thumbprint D: 12 / C: 23 Repository Thumbtack Thumbprint D: 12 / C: 23"
+    },
+    {
+      "href": "/design-systems/twilio",
+      "label": "Twilio Paste D: 17 / C: 32 Figma Repository Storybook Twilio Paste D: 17 / C: 32"
+    },
+    {
+      "href": "/design-systems/uswds",
+      "label": "U.S. Web Design System D: 14 / C: 26 Figma Repository U.S. Web Design System D: 14 / C: 26"
+    },
+    {
+      "href": "/design-systems/uae",
+      "label": "UAE Design System D: 10 / C: 25 Repository UAE Design System D: 10 / C: 25"
+    },
+    {
+      "href": "/design-systems/uber",
+      "label": "Uber Base D: 18 / C: 37 Figma Repository Uber Base D: 18 / C: 37"
+    },
+    {
+      "href": "/design-systems/vercel",
+      "label": "Vercel Geist D: 5 / C: 29 Vercel Geist D: 5 / C: 29"
+    },
+    {
+      "href": "/design-systems/visa",
+      "label": "Visa Design System D: 14 / C: 31 Figma Repository Visa Design System D: 14 / C: 31"
+    },
+    {
+      "href": "/design-systems/vts",
+      "label": "VTS Terra D: 5 / C: 22 VTS Terra D: 5 / C: 22"
+    },
+    {
+      "href": "/design-systems/washingtonpost",
+      "label": "Washington Post Design System D: 14 / C: 23 Figma Washington Post Design System D: 14 / C: 23"
+    },
+    {
+      "href": "/design-systems/wikimedia",
+      "label": "Wikimedia Codex D: 12 / C: 23 Figma Repository Wikimedia Codex D: 12 / C: 23"
+    },
+    {
+      "href": "/design-systems/wonderflow",
+      "label": "Wonderflow Wanda D: 10 / C: 26 Repository Storybook Wonderflow Wanda D: 10 / C: 26"
+    },
+    {
+      "href": "/design-systems/workday",
+      "label": "Workday Canvas D: 16 / C: 24 Repository Storybook Workday Canvas D: 16 / C: 24"
+    },
+    {
+      "href": "/design-systems/workos",
+      "label": "WorkOS Radix D: 12 / C: 19 Figma Repository WorkOS Radix D: 12 / C: 19"
+    },
+    {
+      "href": "/design-systems/zendesk",
+      "label": "Zendesk Garden D: 9 / C: 27 Figma Repository Zendesk Garden D: 9 / C: 27"
+    }
+  ],
+  "directories": [
+    {
+      "href": "/directories/accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "href": "/directories/color-system",
+      "label": "Color System"
+    },
+    {
+      "href": "/directories/typography",
+      "label": "Typography"
+    },
+    {
+      "href": "/directories/component-lifecycle",
+      "label": "Component lifecycle"
+    },
+    {
+      "href": "/directories/component-overview",
+      "label": "Component overview"
+    },
+    {
+      "href": "/directories/component-status",
+      "label": "Component status"
+    },
+    {
+      "href": "/directories/data-visualization",
+      "label": "Data visualization"
+    },
+    {
+      "href": "/directories/elevation",
+      "label": "Elevation"
+    },
+    {
+      "href": "/directories/figma",
+      "label": "Figma"
+    },
+    {
+      "href": "/directories/icons",
+      "label": "Icons"
+    },
+    {
+      "href": "/directories/illustrations",
+      "label": "Illustrations"
+    },
+    {
+      "href": "/directories/international-design",
+      "label": "International Design"
+    },
+    {
+      "href": "/directories/layout",
+      "label": "Layout"
+    },
+    {
+      "href": "/directories/motion",
+      "label": "Motion"
+    },
+    {
+      "href": "/directories/patterns",
+      "label": "Patterns"
+    },
+    {
+      "href": "/directories/repository",
+      "label": "Repository"
+    },
+    {
+      "href": "/directories/responsive",
+      "label": "Responsive"
+    },
+    {
+      "href": "/directories/spacing",
+      "label": "Spacing"
+    },
+    {
+      "href": "/directories/states",
+      "label": "States"
+    },
+    {
+      "href": "/directories/storybook",
+      "label": "Storybook"
+    },
+    {
+      "href": "/directories/styles",
+      "label": "Styles"
+    },
+    {
+      "href": "/directories/theming",
+      "label": "Theming"
+    },
+    {
+      "href": "/directories/tokens",
+      "label": "Tokens"
+    },
+    {
+      "href": "/directories/voice-and-tone",
+      "label": "Voice and Tone"
+    }
+  ],
+  "components": [
+    {
+      "href": "/components/alert-banner",
+      "label": "58 Alert banner"
+    },
+    {
+      "href": "/components/button",
+      "label": "69 Button"
+    },
+    {
+      "href": "/components/checkbox",
+      "label": "67 Checkbox"
+    },
+    {
+      "href": "/components/tabs",
+      "label": "64 Tabs"
+    },
+    {
+      "href": "/components/text-field",
+      "label": "68 Text field"
+    },
+    {
+      "href": "/components/switch",
+      "label": "59 Switch"
+    },
+    {
+      "href": "/components/accordion",
+      "label": "Accordion"
+    },
+    {
+      "href": "/components/action-bar",
+      "label": "Action bar"
+    },
+    {
+      "href": "/components/action-button",
+      "label": "Action button"
+    },
+    {
+      "href": "/components/action-list",
+      "label": "Action list"
+    },
+    {
+      "href": "/components/app-bar",
+      "label": "App bar"
+    },
+    {
+      "href": "/components/autocomplete",
+      "label": "Autocomplete"
+    },
+    {
+      "href": "/components/avatar",
+      "label": "Avatar"
+    },
+    {
+      "href": "/components/badges",
+      "label": "Badges"
+    },
+    {
+      "href": "/components/bottom-sheet",
+      "label": "Bottom sheet"
+    },
+    {
+      "href": "/components/breadcrumbs",
+      "label": "Breadcrumbs"
+    },
+    {
+      "href": "/components/button-group",
+      "label": "Button group"
+    },
+    {
+      "href": "/components/cards",
+      "label": "Cards"
+    },
+    {
+      "href": "/components/chip",
+      "label": "Chip"
+    },
+    {
+      "href": "/components/code-snippet",
+      "label": "Code snippet"
+    },
+    {
+      "href": "/components/combobox",
+      "label": "Combobox"
+    },
+    {
+      "href": "/components/data-table",
+      "label": "Data table"
+    },
+    {
+      "href": "/components/date-picker",
+      "label": "Date picker"
+    },
+    {
+      "href": "/components/dialog",
+      "label": "Dialog"
+    },
+    {
+      "href": "/components/divider",
+      "label": "Divider"
+    },
+    {
+      "href": "/components/drawer",
+      "label": "Drawer"
+    },
+    {
+      "href": "/components/dropdown",
+      "label": "Dropdown"
+    },
+    {
+      "href": "/components/empty-state",
+      "label": "Empty state"
+    },
+    {
+      "href": "/components/filter-input",
+      "label": "Filter input"
+    },
+    {
+      "href": "/components/form",
+      "label": "Form"
+    },
+    {
+      "href": "/components/help-text",
+      "label": "Help text"
+    },
+    {
+      "href": "/components/icon",
+      "label": "Icon"
+    },
+    {
+      "href": "/components/inline-message",
+      "label": "Inline message"
+    },
+    {
+      "href": "/components/label",
+      "label": "Label"
+    },
+    {
+      "href": "/components/link",
+      "label": "Link"
+    },
+    {
+      "href": "/components/list",
+      "label": "List"
+    },
+    {
+      "href": "/components/menus",
+      "label": "Menus"
+    },
+    {
+      "href": "/components/modal",
+      "label": "Modal"
+    },
+    {
+      "href": "/components/navigation-bar",
+      "label": "Navigation bar"
+    },
+    {
+      "href": "/components/page-header",
+      "label": "Page header"
+    },
+    {
+      "href": "/components/pagination",
+      "label": "Pagination"
+    },
+    {
+      "href": "/components/popover",
+      "label": "Popover"
+    },
+    {
+      "href": "/components/progress-bar",
+      "label": "Progress bar"
+    },
+    {
+      "href": "/components/progress-indicator",
+      "label": "Progress indicator"
+    },
+    {
+      "href": "/components/radio-button",
+      "label": "Radio button"
+    },
+    {
+      "href": "/components/search",
+      "label": "Search"
+    },
+    {
+      "href": "/components/segmented-control",
+      "label": "Segmented control"
+    },
+    {
+      "href": "/components/select",
+      "label": "Select"
+    },
+    {
+      "href": "/components/sidebar",
+      "label": "Sidebar"
+    },
+    {
+      "href": "/components/slider",
+      "label": "Slider"
+    },
+    {
+      "href": "/components/snackbar",
+      "label": "Snackbar"
+    },
+    {
+      "href": "/components/tag",
+      "label": "Tag"
+    },
+    {
+      "href": "/components/text-area",
+      "label": "Text area"
+    },
+    {
+      "href": "/components/tooltip",
+      "label": "Tooltip"
+    },
+    {
+      "href": "/components/tree-view",
+      "label": "Tree view"
+    }
+  ],
+  "articles": [
+    {
+      "href": "/articles/how-to-create-a-design-system-with-ai-tools",
+      "label": "Cover for the article on creating a design system with AI tools How to create a design system with AI tools Design System Nov 14, 2026"
+    },
+    {
+      "href": "/articles/how-to-create-a-design-system-in-figma",
+      "label": "How to create a design system in Figma that scales Figma Aug 10, 2026"
+    },
+    {
+      "href": "/articles/repeatable-ai-design-system-workflows",
+      "label": "Cover for the article on repeatable AI-prompt workflows in design systems Why a good AI prompt is not yet a repeatable design-system workflow AI-ready Design System Jul 27, 2026"
+    },
+    {
+      "href": "/articles/design-tokens-system-data",
+      "label": "Cover for the article on when a token library becomes usable system data When does a token library become usable system data? AI-ready Design System Jul 14, 2026"
+    },
+    {
+      "href": "/articles/reusable-assets-system-context",
+      "label": "What turns reusable assets into usable system context AI-ready Design System Jun 29, 2026"
+    },
+    {
+      "href": "/articles/ai-design-system-context",
+      "label": "Why AI sees your design system but does not understand it AI-ready Design System Jun 15, 2026"
+    },
+    {
+      "href": "/articles/ai-guess-zones-design-system",
+      "label": "Cover for the article on where AI starts guessing in a design system Where AI starts guessing first in your design system AI-ready Design System May 30, 2026"
+    },
+    {
+      "href": "/articles/ai-ready-design-system",
+      "label": "Cover for the article AI-ready design systems AI-ready design systems: how to build a system that works for people, code, and AI AI-ready Design System May 14, 2026"
+    },
+    {
+      "href": "/articles/11-best-design-system-examples-in-2026",
+      "label": "11 best design system examples in 2027 11 best Design System examples in 2027 Design System Feb 27, 2026"
+    },
+    {
+      "href": "/articles/typography-system-101-a-step-by-step-guide",
+      "label": "Typography Systems in UI/UX Design by Design Systems Surf Typography System 101: a Step‑by‑Step Guide Typography Feb 18, 2026"
+    },
+    {
+      "href": "/articles/do-you-have-a-typography-system-or-just-text-styles",
+      "label": "Do you have a Typography System or just text styles? Typography Jan 12, 2026"
+    },
+    {
+      "href": "/articles/how-we-went-from-style-guides-to-real-design-systems",
+      "label": "How we went from Style Guides to real Design Systems How we went from Style Guides to real Design Systems Design System Nov 25, 2025"
+    },
+    {
+      "href": "/articles/how-does-a-design-system-help-to-scale-projects",
+      "label": "How does a Design System help to scale projects? Design System Nov 22, 2025"
+    },
+    {
+      "href": "/articles/what-is-a-design-system-and-why-is-it-needed",
+      "label": "What is a Design System and why is it needed? Design System Nov 9, 2025"
+    },
+    {
+      "href": "/articles/how-to-kick-start-of-your-design-system-with-ai",
+      "label": "How to kick start of your Design System with AI AI Oct 28, 2025"
+    },
+    {
+      "href": "/articles/design-system-or-ui-kit-what-is-the-difference",
+      "label": "Design System or UI Kit: what is the difference? Design System Oct 21, 2025"
+    },
+    {
+      "href": "/articles/depth-with-purpose-how-elevation-adds-realism-and-hierarchy",
+      "label": "Depth with purpose: how Elevation adds realism and hierarchy Elevation Oct 15, 2025"
+    },
+    {
+      "href": "/articles/5-steps-to-creating-a-design-system-from-scratch",
+      "label": "5 steps to creating a Design System from scratch Design System Oct 7, 2025"
+    },
+    {
+      "href": "/articles/color-in-design-systems",
+      "label": "Color in Design Systems How Design Systems use Color to bring order and clarity Color Aug 20, 2025"
+    },
+    {
+      "href": "/articles/more-than-just-fonts-the-anatomy-of-typography-in-design-systems",
+      "label": "Typography in Design Systems More than just fonts: the anatomy of Typography in Design Systems Typography Jul 7, 2025"
+    },
+    {
+      "href": "/articles/one-stack-to-rule-them-all-figma-s-2025-power-suite-and-what-it-means-for-your-workflow",
+      "label": "Figma's new products release: Draw, Sites, Buzz, and Make One stack to rule them all: Figma’s 2025 power‑suite and what it means for your workflow Figma Jun 3, 2025"
+    },
+    {
+      "href": "/articles/the-building-blocks-of-great-design-systems-5-essential-categories",
+      "label": "TOP Design Systems components The building blocks of great Design Systems: 5 essential categories Components May 19, 2025"
+    },
+    {
+      "href": "/articles/top-5-design-systems-you-might-ve-missed-but-shouldnt",
+      "label": "Top 5 Design Systems you might’ve missed Top 5 Design Systems you might’ve missed (but shouldn’t) Design System Apr 8, 2025"
+    }
+  ],
+  "blueprints": [
+    {
+      "href": "/blueprints/checkbox",
+      "label": "Checkbox"
+    },
+    {
+      "href": "/blueprints/chip",
+      "label": "Chip"
+    },
+    {
+      "href": "/blueprints/radio-button",
+      "label": "Radio button"
+    },
+    {
+      "href": "/blueprints/segmented-control",
+      "label": "Segmented control"
+    },
+    {
+      "href": "/blueprints/slider",
+      "label": "Slider"
+    },
+    {
+      "href": "/blueprints/switch",
+      "label": "Switch"
+    },
+    {
+      "href": "/blueprints/tabs",
+      "label": "Tabs"
+    }
+  ],
+  "guides": [
+    {
+      "href": "/guides/accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "href": "/guides/atomic-design",
+      "label": "Atomic Design"
+    },
+    {
+      "href": "/guides/color",
+      "label": "Color"
+    },
+    {
+      "href": "/guides/component",
+      "label": "Component"
+    },
+    {
+      "href": "/guides/design-system",
+      "label": "Design System"
+    },
+    {
+      "href": "/guides/design-token",
+      "label": "Design Token"
+    },
+    {
+      "href": "/guides/elevation",
+      "label": "Elevation"
+    },
+    {
+      "href": "/guides/foundations",
+      "label": "Foundations"
+    },
+    {
+      "href": "/guides/icons",
+      "label": "Icons"
+    },
+    {
+      "href": "/guides/layout",
+      "label": "Layout"
+    },
+    {
+      "href": "/guides/pattern",
+      "label": "Pattern"
+    },
+    {
+      "href": "/guides/single-source-of-truth",
+      "label": "Single Source of Truth"
+    },
+    {
+      "href": "/guides/spacing",
+      "label": "Spacing"
+    },
+    {
+      "href": "/guides/typography",
+      "label": "Typography"
+    },
+    {
+      "href": "/guides/ui-kit",
+      "label": "UI Kit"
+    },
+    {
+      "href": "/guides/usability",
+      "label": "Usability"
+    },
+    {
+      "href": "/guides/user-experience",
+      "label": "User Experience (UX)"
+    },
+    {
+      "href": "/guides/user-interface",
+      "label": "User Interface (UI)"
+    }
+  ],
+  "glossary": [
+    {
+      "href": "/glossary/accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "href": "/glossary/atomic-design",
+      "label": "Atomic Design"
+    },
+    {
+      "href": "/glossary/atom",
+      "label": "Atom"
+    },
+    {
+      "href": "/glossary/breakpoints",
+      "label": "Breakpoints"
+    },
+    {
+      "href": "/glossary/color-system",
+      "label": "Color system"
+    },
+    {
+      "href": "/glossary/component",
+      "label": "Component"
+    },
+    {
+      "href": "/glossary/component-library",
+      "label": "Component library"
+    },
+    {
+      "href": "/glossary/data-visualization",
+      "label": "Data visualization"
+    },
+    {
+      "href": "/glossary/design-language",
+      "label": "Design language"
+    },
+    {
+      "href": "/glossary/design-system",
+      "label": "Design System"
+    },
+    {
+      "href": "/glossary/design-system-principles",
+      "label": "Design System principles"
+    },
+    {
+      "href": "/glossary/design-token",
+      "label": "Design token"
+    },
+    {
+      "href": "/glossary/elevation",
+      "label": "Elevation"
+    },
+    {
+      "href": "/glossary/figma",
+      "label": "Figma"
+    },
+    {
+      "href": "/glossary/framework",
+      "label": "Framework"
+    },
+    {
+      "href": "/glossary/grid-system",
+      "label": "Grid system"
+    },
+    {
+      "href": "/glossary/icons",
+      "label": "Icons"
+    },
+    {
+      "href": "/glossary/information-architecture",
+      "label": "Information architecture"
+    },
+    {
+      "href": "/glossary/layout",
+      "label": "Layout"
+    },
+    {
+      "href": "/glossary/material-design",
+      "label": "Material Design"
+    },
+    {
+      "href": "/glossary/molecule",
+      "label": "Molecule"
+    },
+    {
+      "href": "/glossary/motion",
+      "label": "Motion"
+    },
+    {
+      "href": "/glossary/organism",
+      "label": "Organism"
+    },
+    {
+      "href": "/glossary/pattern",
+      "label": "Pattern"
+    },
+    {
+      "href": "/glossary/prototype",
+      "label": "Prototype"
+    },
+    {
+      "href": "/glossary/properties",
+      "label": "Properties"
+    },
+    {
+      "href": "/glossary/repository",
+      "label": "Repository"
+    },
+    {
+      "href": "/glossary/responsive",
+      "label": "Responsive"
+    },
+    {
+      "href": "/glossary/single-source-of-truth",
+      "label": "Single Source of Truth"
+    },
+    {
+      "href": "/glossary/slots",
+      "label": "Slots"
+    },
+    {
+      "href": "/glossary/spacing",
+      "label": "Spacing"
+    },
+    {
+      "href": "/glossary/states",
+      "label": "States"
+    },
+    {
+      "href": "/glossary/storybook",
+      "label": "Storybook"
+    },
+    {
+      "href": "/glossary/style-guide",
+      "label": "Style guide"
+    },
+    {
+      "href": "/glossary/system-architecture",
+      "label": "System architecture"
+    },
+    {
+      "href": "/glossary/theming",
+      "label": "Theming"
+    },
+    {
+      "href": "/glossary/typography",
+      "label": "Typography"
+    },
+    {
+      "href": "/glossary/ui-kit",
+      "label": "UI Kit"
+    },
+    {
+      "href": "/glossary/usability",
+      "label": "Usability"
+    },
+    {
+      "href": "/glossary/user-centered-design",
+      "label": "User-centered design"
+    },
+    {
+      "href": "/glossary/user-experience-ux",
+      "label": "User Experience (UX)"
+    },
+    {
+      "href": "/glossary/user-interface-ui",
+      "label": "User Interface (UI)"
+    },
+    {
+      "href": "/glossary/visual-hierarchy",
+      "label": "Visual hierarchy"
+    },
+    {
+      "href": "/glossary/voice-and-tone",
+      "label": "Voice and Tone"
+    },
+    {
+      "href": "/glossary/wireframes",
+      "label": "Wireframes"
+    },
+    {
+      "href": "/glossary/what-is-a-design-system-glossary",
+      "label": "What is a Design System Glossary?"
+    }
+  ]
+}
