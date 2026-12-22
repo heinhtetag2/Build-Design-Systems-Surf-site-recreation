@@ -2,413 +2,791 @@
   "products": [
     {
       "href": "/products/color-foundation",
-      "label": "Color Foundation token panel: a blue-400 value mapped to the bg.intent.accent role System"
+      "label": "Color Foundation token panel: a blue-400 value mapped to the bg.intent.accent role System",
+      "image": "/assets/catalog/products--color-foundation.png",
+      "imageAlt": "Color Foundation token panel: a blue-400 value mapped to the bg.intent.accent role"
     },
     {
       "href": "/products/typography-foundation",
-      "label": "Typography Foundation token panel: Display style mapped to font, weight, and size tokens System"
+      "label": "Typography Foundation token panel: Display style mapped to font, weight, and size tokens System",
+      "image": "/assets/catalog/products--typography-foundation.png",
+      "imageAlt": "Typography Foundation token panel: Display style mapped to font, weight, and size tokens"
     },
     {
       "href": "/products/ai-ready-roadmap",
-      "label": "AI readiness criteria for design systems"
+      "label": "AI readiness criteria for design systems",
+      "image": "/assets/catalog/products--ai-ready-roadmap.png",
+      "imageAlt": "AI readiness criteria for design systems"
     },
     {
       "href": "/products/design-agents",
-      "label": "View product"
+      "label": "View product",
+      "image": "/assets/catalog/products--design-agents.png",
+      "imageAlt": "View product"
     },
     {
       "href": "/products/design-system-goals",
-      "label": "Design System Goals Framework"
+      "label": "Design System Goals Framework",
+      "image": "/assets/catalog/products--design-system-goals.png",
+      "imageAlt": "Design System Goals Framework"
     },
     {
       "href": "/products/spacing-foundation",
-      "label": "Spacing Foundation System"
+      "label": "Spacing Foundation System",
+      "image": "/assets/catalog/products--spacing-foundation.png",
+      "imageAlt": "Spacing Foundation System"
     },
     {
       "href": "/products/layout-foundation",
-      "label": "Layout Foundation System"
+      "label": "Layout Foundation System",
+      "image": "/assets/catalog/products--layout-foundation.png",
+      "imageAlt": "Layout Foundation System"
     },
     {
       "href": "/products/radius-foundation",
-      "label": "Radius Foundation System"
+      "label": "Radius Foundation System",
+      "image": "/assets/catalog/products--radius-foundation.png",
+      "imageAlt": "Radius Foundation System"
     },
     {
       "href": "/products/border-foundation",
-      "label": "Border Foundation System"
+      "label": "Border Foundation System",
+      "image": "/assets/catalog/products--border-foundation.png",
+      "imageAlt": "Border Foundation System"
     },
     {
       "href": "/products/elevation-foundation",
-      "label": "Elevation Foundation System"
+      "label": "Elevation Foundation System",
+      "image": "/assets/catalog/products--elevation-foundation.png",
+      "imageAlt": "Elevation Foundation System"
     },
     {
       "href": "/products/motion-foundation",
-      "label": "Motion Foundation System"
+      "label": "Motion Foundation System",
+      "image": "/assets/catalog/products--motion-foundation.png",
+      "imageAlt": "Motion Foundation System"
     },
     {
       "href": "/products/typography-audit",
-      "label": "Typography System Audit"
+      "label": "Typography System Audit",
+      "image": "/assets/catalog/products--typography-audit.svg",
+      "imageAlt": "Typography System Audit"
     }
   ],
   "design-systems": [
     {
       "href": "/design-systems/apple",
-      "label": "Apple HIG"
+      "label": "Apple HIG",
+      "image": "/assets/catalog/design-systems--apple.svg",
+      "imageAlt": "Apple HIG"
     },
     {
       "href": "/design-systems/google",
-      "label": "Google Material"
+      "label": "Google Material",
+      "image": "/assets/catalog/design-systems--google.svg",
+      "imageAlt": "Google Material"
     },
     {
       "href": "/design-systems/microsoft",
-      "label": "Microsoft Fluent"
+      "label": "Microsoft Fluent",
+      "image": "/assets/catalog/design-systems--microsoft.svg",
+      "imageAlt": "Microsoft Fluent"
     },
     {
       "href": "/design-systems/aalto-university",
-      "label": "Aalto University Design System D: 9 / C: 34 Storybook Aalto University Design System D: 9 / C: 34"
+      "label": "Aalto University Design System D: 9 / C: 34 Storybook Aalto University Design System D: 9 / C: 34",
+      "image": "/assets/catalog/design-systems--aalto-university.svg",
+      "imageAlt": "Aalto University Design System D: 9 / C: 34 Storybook Aalto University Design System D: 9 / C: 34",
+      "foundationsCount": 9,
+      "componentsCount": 34
     },
     {
       "href": "/design-systems/adobe",
-      "label": "Adobe Spectrum D: 18 / C: 37 Repository Storybook Adobe Spectrum D: 18 / C: 37"
+      "label": "Adobe Spectrum D: 18 / C: 37 Repository Storybook Adobe Spectrum D: 18 / C: 37",
+      "image": "/assets/catalog/design-systems--adobe.svg",
+      "imageAlt": "Adobe Spectrum D: 18 / C: 37 Repository Storybook Adobe Spectrum D: 18 / C: 37",
+      "foundationsCount": 18,
+      "componentsCount": 37
     },
     {
       "href": "/design-systems/alaskaairlines",
-      "label": "Alaska Airlines Auro D: 6 / C: 23 Alaska Airlines Auro D: 6 / C: 23"
+      "label": "Alaska Airlines Auro D: 6 / C: 23 Alaska Airlines Auro D: 6 / C: 23",
+      "image": "/assets/catalog/design-systems--alaskaairlines.svg",
+      "imageAlt": "Alaska Airlines Auro D: 6 / C: 23 Alaska Airlines Auro D: 6 / C: 23",
+      "foundationsCount": 6,
+      "componentsCount": 23
     },
     {
       "href": "/design-systems/amazon",
-      "label": "Amazon Cloudscape D: 16 / C: 32 Figma Repository Amazon Cloudscape D: 16 / C: 32"
+      "label": "Amazon Cloudscape D: 16 / C: 32 Figma Repository Amazon Cloudscape D: 16 / C: 32",
+      "image": "/assets/catalog/design-systems--amazon.svg",
+      "imageAlt": "Amazon Cloudscape D: 16 / C: 32 Figma Repository Amazon Cloudscape D: 16 / C: 32",
+      "foundationsCount": 16,
+      "componentsCount": 32
     },
     {
       "href": "/design-systems/ant-group",
-      "label": "Ant Group Ant Design D: 12 / C: 33 Repository Ant Group Ant Design D: 12 / C: 33"
+      "label": "Ant Group Ant Design D: 12 / C: 33 Repository Ant Group Ant Design D: 12 / C: 33",
+      "image": "/assets/catalog/design-systems--ant-group.svg",
+      "imageAlt": "Ant Group Ant Design D: 12 / C: 33 Repository Ant Group Ant Design D: 12 / C: 33",
+      "foundationsCount": 12,
+      "componentsCount": 33
     },
     {
       "href": "/design-systems/arbetsformedlingen",
-      "label": "Arbetsförmedlingen Design System D: 14 / C: 33 Figma Repository Storybook Arbetsförmedlingen Design System D: 14 / C: 33"
+      "label": "Arbetsförmedlingen Design System D: 14 / C: 33 Figma Repository Storybook Arbetsförmedlingen Design System D: 14 / C: 33",
+      "image": "/assets/catalog/design-systems--arbetsformedlingen.svg",
+      "imageAlt": "Arbetsförmedlingen Design System D: 14 / C: 33 Figma Repository Storybook Arbetsförmedlingen Design System D: 14 / C: 33",
+      "foundationsCount": 14,
+      "componentsCount": 33
     },
     {
       "href": "/design-systems/atlassian",
-      "label": "Atlassian Design System D: 14 / C: 35 Figma Repository Storybook Atlassian Design System D: 14 / C: 35"
+      "label": "Atlassian Design System D: 14 / C: 35 Figma Repository Storybook Atlassian Design System D: 14 / C: 35",
+      "image": "/assets/catalog/design-systems--atlassian.svg",
+      "imageAlt": "Atlassian Design System D: 14 / C: 35 Figma Repository Storybook Atlassian Design System D: 14 / C: 35",
+      "foundationsCount": 14,
+      "componentsCount": 35
     },
     {
       "href": "/design-systems/audi",
-      "label": "Audi Design System D: 8 / C: 23 Audi Design System D: 8 / C: 23"
+      "label": "Audi Design System D: 8 / C: 23 Audi Design System D: 8 / C: 23",
+      "image": "/assets/catalog/design-systems--audi.svg",
+      "imageAlt": "Audi Design System D: 8 / C: 23 Audi Design System D: 8 / C: 23",
+      "foundationsCount": 8,
+      "componentsCount": 23
     },
     {
       "href": "/design-systems/australiangov",
-      "label": "Australian Gov Agriculture D: 12 / C: 34 Repository Australian Gov Agriculture D: 12 / C: 34"
+      "label": "Australian Gov Agriculture D: 12 / C: 34 Repository Australian Gov Agriculture D: 12 / C: 34",
+      "image": "/assets/catalog/design-systems--australiangov.svg",
+      "imageAlt": "Australian Gov Agriculture D: 12 / C: 34 Repository Australian Gov Agriculture D: 12 / C: 34",
+      "foundationsCount": 12,
+      "componentsCount": 34
     },
     {
       "href": "/design-systems/aviva",
-      "label": "Aviva Design System D: 6 / C: 31 Aviva Design System D: 6 / C: 31"
+      "label": "Aviva Design System D: 6 / C: 31 Aviva Design System D: 6 / C: 31",
+      "image": "/assets/catalog/design-systems--aviva.svg",
+      "imageAlt": "Aviva Design System D: 6 / C: 31 Aviva Design System D: 6 / C: 31",
+      "foundationsCount": 6,
+      "componentsCount": 31
     },
     {
       "href": "/design-systems/basis",
-      "label": "Basis Design System D: 16 / C: 31 Storybook Basis Design System D: 16 / C: 31"
+      "label": "Basis Design System D: 16 / C: 31 Storybook Basis Design System D: 16 / C: 31",
+      "image": "/assets/catalog/design-systems--basis.svg",
+      "imageAlt": "Basis Design System D: 16 / C: 31 Storybook Basis Design System D: 16 / C: 31",
+      "foundationsCount": 16,
+      "componentsCount": 31
     },
     {
       "href": "/design-systems/bbc",
-      "label": "BBC Design System D: 7 / C: 10 Repository Storybook BBC Design System D: 7 / C: 10"
+      "label": "BBC Design System D: 7 / C: 10 Repository Storybook BBC Design System D: 7 / C: 10",
+      "image": "/assets/catalog/design-systems--bbc.svg",
+      "imageAlt": "BBC Design System D: 7 / C: 10 Repository Storybook BBC Design System D: 7 / C: 10",
+      "foundationsCount": 7,
+      "componentsCount": 10
     },
     {
       "href": "/design-systems/biings",
-      "label": "Biings Design System D: 5 / C: 19 Biings Design System D: 5 / C: 19"
+      "label": "Biings Design System D: 5 / C: 19 Biings Design System D: 5 / C: 19",
+      "image": "/assets/catalog/design-systems--biings.svg",
+      "imageAlt": "Biings Design System D: 5 / C: 19 Biings Design System D: 5 / C: 19",
+      "foundationsCount": 5,
+      "componentsCount": 19
     },
     {
       "href": "/design-systems/brainly",
-      "label": "Brainly Pencil D: 14 / C: 10 Figma Storybook Brainly Pencil D: 14 / C: 10"
+      "label": "Brainly Pencil D: 14 / C: 10 Figma Storybook Brainly Pencil D: 14 / C: 10",
+      "image": "/assets/catalog/design-systems--brainly.svg",
+      "imageAlt": "Brainly Pencil D: 14 / C: 10 Figma Storybook Brainly Pencil D: 14 / C: 10",
+      "foundationsCount": 14,
+      "componentsCount": 10
     },
     {
       "href": "/design-systems/carrefour",
-      "label": "Carrefour Marcel D: 13 / C: 30 Carrefour Marcel D: 13 / C: 30"
+      "label": "Carrefour Marcel D: 13 / C: 30 Carrefour Marcel D: 13 / C: 30",
+      "image": "/assets/catalog/design-systems--carrefour.svg",
+      "imageAlt": "Carrefour Marcel D: 13 / C: 30 Carrefour Marcel D: 13 / C: 30",
+      "foundationsCount": 13,
+      "componentsCount": 30
     },
     {
       "href": "/design-systems/cashapp",
-      "label": "Cash App Design System D: 5 / C: 0 Cash App Design System D: 5 / C: 0"
+      "label": "Cash App Design System D: 5 / C: 0 Cash App Design System D: 5 / C: 0",
+      "image": "/assets/catalog/design-systems--cashapp.svg",
+      "imageAlt": "Cash App Design System D: 5 / C: 0 Cash App Design System D: 5 / C: 0",
+      "foundationsCount": 5,
+      "componentsCount": 0
     },
     {
       "href": "/design-systems/cms",
-      "label": "CMS Design System D: 11 / C: 23 Repository Storybook CMS Design System D: 11 / C: 23"
+      "label": "CMS Design System D: 11 / C: 23 Repository Storybook CMS Design System D: 11 / C: 23",
+      "image": "/assets/catalog/design-systems--cms.svg",
+      "imageAlt": "CMS Design System D: 11 / C: 23 Repository Storybook CMS Design System D: 11 / C: 23",
+      "foundationsCount": 11,
+      "componentsCount": 23
     },
     {
       "href": "/design-systems/datadog",
-      "label": "Datadog Druids D: 10 / C: 38 Figma Datadog Druids D: 10 / C: 38"
+      "label": "Datadog Druids D: 10 / C: 38 Figma Datadog Druids D: 10 / C: 38",
+      "image": "/assets/catalog/design-systems--datadog.svg",
+      "imageAlt": "Datadog Druids D: 10 / C: 38 Figma Datadog Druids D: 10 / C: 38",
+      "foundationsCount": 10,
+      "componentsCount": 38
     },
     {
       "href": "/design-systems/dell",
-      "label": "Dell Design System D: 11 / C: 34 Storybook Dell Design System D: 11 / C: 34"
+      "label": "Dell Design System D: 11 / C: 34 Storybook Dell Design System D: 11 / C: 34",
+      "image": "/assets/catalog/design-systems--dell.svg",
+      "imageAlt": "Dell Design System D: 11 / C: 34 Storybook Dell Design System D: 11 / C: 34",
+      "foundationsCount": 11,
+      "componentsCount": 34
     },
     {
       "href": "/design-systems/denmark",
-      "label": "Denmark Design System D: 12 / C: 25 Figma Repository Denmark Design System D: 12 / C: 25"
+      "label": "Denmark Design System D: 12 / C: 25 Figma Repository Denmark Design System D: 12 / C: 25",
+      "image": "/assets/catalog/design-systems--denmark.svg",
+      "imageAlt": "Denmark Design System D: 12 / C: 25 Figma Repository Denmark Design System D: 12 / C: 25",
+      "foundationsCount": 12,
+      "componentsCount": 25
     },
     {
       "href": "/design-systems/docplanner",
-      "label": "Docplanner Watson D: 10 / C: 31 Repository Docplanner Watson D: 10 / C: 31"
+      "label": "Docplanner Watson D: 10 / C: 31 Repository Docplanner Watson D: 10 / C: 31",
+      "image": "/assets/catalog/design-systems--docplanner.svg",
+      "imageAlt": "Docplanner Watson D: 10 / C: 31 Repository Docplanner Watson D: 10 / C: 31",
+      "foundationsCount": 10,
+      "componentsCount": 31
     },
     {
       "href": "/design-systems/ebay",
-      "label": "eBay Evo D: 16 / C: 32 Figma Repository Storybook eBay Evo D: 16 / C: 32"
+      "label": "eBay Evo D: 16 / C: 32 Figma Repository Storybook eBay Evo D: 16 / C: 32",
+      "image": "/assets/catalog/design-systems--ebay.svg",
+      "imageAlt": "eBay Evo D: 16 / C: 32 Figma Repository Storybook eBay Evo D: 16 / C: 32",
+      "foundationsCount": 16,
+      "componentsCount": 32
     },
     {
       "href": "/design-systems/elastic",
-      "label": "Elastic Design System D: 12 / C: 37 Figma Repository Elastic Design System D: 12 / C: 37"
+      "label": "Elastic Design System D: 12 / C: 37 Figma Repository Elastic Design System D: 12 / C: 37",
+      "image": "/assets/catalog/design-systems--elastic.svg",
+      "imageAlt": "Elastic Design System D: 12 / C: 37 Figma Repository Elastic Design System D: 12 / C: 37",
+      "foundationsCount": 12,
+      "componentsCount": 37
     },
     {
       "href": "/design-systems/elisa",
-      "label": "Elisa Design System D: 10 / C: 30 Storybook Elisa Design System D: 10 / C: 30"
+      "label": "Elisa Design System D: 10 / C: 30 Storybook Elisa Design System D: 10 / C: 30",
+      "image": "/assets/catalog/design-systems--elisa.svg",
+      "imageAlt": "Elisa Design System D: 10 / C: 30 Storybook Elisa Design System D: 10 / C: 30",
+      "foundationsCount": 10,
+      "componentsCount": 30
     },
     {
       "href": "/design-systems/esri",
-      "label": "Esri Calcite D: 9 / C: 35 Figma Repository Esri Calcite D: 9 / C: 35"
+      "label": "Esri Calcite D: 9 / C: 35 Figma Repository Esri Calcite D: 9 / C: 35",
+      "image": "/assets/catalog/design-systems--esri.svg",
+      "imageAlt": "Esri Calcite D: 9 / C: 35 Figma Repository Esri Calcite D: 9 / C: 35",
+      "foundationsCount": 9,
+      "componentsCount": 35
     },
     {
       "href": "/design-systems/generalelectric",
-      "label": "General Electric Edison D: 12 / C: 33 General Electric Edison D: 12 / C: 33"
+      "label": "General Electric Edison D: 12 / C: 33 General Electric Edison D: 12 / C: 33",
+      "image": "/assets/catalog/design-systems--generalelectric.svg",
+      "imageAlt": "General Electric Edison D: 12 / C: 33 General Electric Edison D: 12 / C: 33",
+      "foundationsCount": 12,
+      "componentsCount": 33
     },
     {
       "href": "/design-systems/github",
-      "label": "GitHub Primer D: 12 / C: 32 Figma Repository Storybook GitHub Primer D: 12 / C: 32"
+      "label": "GitHub Primer D: 12 / C: 32 Figma Repository Storybook GitHub Primer D: 12 / C: 32",
+      "image": "/assets/catalog/design-systems--github.svg",
+      "imageAlt": "GitHub Primer D: 12 / C: 32 Figma Repository Storybook GitHub Primer D: 12 / C: 32",
+      "foundationsCount": 12,
+      "componentsCount": 32
     },
     {
       "href": "/design-systems/gitlab",
-      "label": "GitLab Pajamas D: 19 / C: 34 Figma Repository Storybook GitLab Pajamas D: 19 / C: 34"
+      "label": "GitLab Pajamas D: 19 / C: 34 Figma Repository Storybook GitLab Pajamas D: 19 / C: 34",
+      "image": "/assets/catalog/design-systems--gitlab.svg",
+      "imageAlt": "GitLab Pajamas D: 19 / C: 34 Figma Repository Storybook GitLab Pajamas D: 19 / C: 34",
+      "foundationsCount": 19,
+      "componentsCount": 34
     },
     {
       "href": "/design-systems/govuk",
-      "label": "GOV.UK Design System D: 12 / C: 18 Repository Storybook GOV.UK Design System D: 12 / C: 18"
+      "label": "GOV.UK Design System D: 12 / C: 18 Repository Storybook GOV.UK Design System D: 12 / C: 18",
+      "image": "/assets/catalog/design-systems--govuk.svg",
+      "imageAlt": "GOV.UK Design System D: 12 / C: 18 Repository Storybook GOV.UK Design System D: 12 / C: 18",
+      "foundationsCount": 12,
+      "componentsCount": 18
     },
     {
       "href": "/design-systems/helsinki",
-      "label": "Helsinki Design System D: 12 / C: 25 Figma Repository Storybook Helsinki Design System D: 12 / C: 25"
+      "label": "Helsinki Design System D: 12 / C: 25 Figma Repository Storybook Helsinki Design System D: 12 / C: 25",
+      "image": "/assets/catalog/design-systems--helsinki.svg",
+      "imageAlt": "Helsinki Design System D: 12 / C: 25 Figma Repository Storybook Helsinki Design System D: 12 / C: 25",
+      "foundationsCount": 12,
+      "componentsCount": 25
     },
     {
       "href": "/design-systems/ibm",
-      "label": "IBM Carbon D: 14 / C: 31 Figma Repository Storybook IBM Carbon D: 14 / C: 31"
+      "label": "IBM Carbon D: 14 / C: 31 Figma Repository Storybook IBM Carbon D: 14 / C: 31",
+      "image": "/assets/catalog/design-systems--ibm.svg",
+      "imageAlt": "IBM Carbon D: 14 / C: 31 Figma Repository Storybook IBM Carbon D: 14 / C: 31",
+      "foundationsCount": 14,
+      "componentsCount": 31
     },
     {
       "href": "/design-systems/ideagen",
-      "label": "Ideagen Helix D: 10 / C: 27 Ideagen Helix D: 10 / C: 27"
+      "label": "Ideagen Helix D: 10 / C: 27 Ideagen Helix D: 10 / C: 27",
+      "image": "/assets/catalog/design-systems--ideagen.svg",
+      "imageAlt": "Ideagen Helix D: 10 / C: 27 Ideagen Helix D: 10 / C: 27",
+      "foundationsCount": 10,
+      "componentsCount": 27
     },
     {
       "href": "/design-systems/inps",
-      "label": "INPS Sirio D: 13 / C: 24 Figma Repository INPS Sirio D: 13 / C: 24"
+      "label": "INPS Sirio D: 13 / C: 24 Figma Repository INPS Sirio D: 13 / C: 24",
+      "image": "/assets/catalog/design-systems--inps.svg",
+      "imageAlt": "INPS Sirio D: 13 / C: 24 Figma Repository INPS Sirio D: 13 / C: 24",
+      "foundationsCount": 13,
+      "componentsCount": 24
     },
     {
       "href": "/design-systems/kajabi",
-      "label": "Kajabi Sage D: 5 / C: 33 Repository Storybook Kajabi Sage D: 5 / C: 33"
+      "label": "Kajabi Sage D: 5 / C: 33 Repository Storybook Kajabi Sage D: 5 / C: 33",
+      "image": "/assets/catalog/design-systems--kajabi.svg",
+      "imageAlt": "Kajabi Sage D: 5 / C: 33 Repository Storybook Kajabi Sage D: 5 / C: 33",
+      "foundationsCount": 5,
+      "componentsCount": 33
     },
     {
       "href": "/design-systems/kiwicom",
-      "label": "Kiwicom Orbit D: 16 / C: 33 Figma Repository Storybook Kiwicom Orbit D: 16 / C: 33"
+      "label": "Kiwicom Orbit D: 16 / C: 33 Figma Repository Storybook Kiwicom Orbit D: 16 / C: 33",
+      "image": "/assets/catalog/design-systems--kiwicom.svg",
+      "imageAlt": "Kiwicom Orbit D: 16 / C: 33 Figma Repository Storybook Kiwicom Orbit D: 16 / C: 33",
+      "foundationsCount": 16,
+      "componentsCount": 33
     },
     {
       "href": "/design-systems/lemon-squeezy",
-      "label": "Lemon Squeezy Wedges D: 4 / C: 20 Figma Repository Lemon Squeezy Wedges D: 4 / C: 20"
+      "label": "Lemon Squeezy Wedges D: 4 / C: 20 Figma Repository Lemon Squeezy Wedges D: 4 / C: 20",
+      "image": "/assets/catalog/design-systems--lemon-squeezy.svg",
+      "imageAlt": "Lemon Squeezy Wedges D: 4 / C: 20 Figma Repository Lemon Squeezy Wedges D: 4 / C: 20",
+      "foundationsCount": 4,
+      "componentsCount": 20
     },
     {
       "href": "/design-systems/line",
-      "label": "Line Design System D: 7 / C: 25 Line Design System D: 7 / C: 25"
+      "label": "Line Design System D: 7 / C: 25 Line Design System D: 7 / C: 25",
+      "image": "/assets/catalog/design-systems--line.svg",
+      "imageAlt": "Line Design System D: 7 / C: 25 Line Design System D: 7 / C: 25",
+      "foundationsCount": 7,
+      "componentsCount": 25
     },
     {
       "href": "/design-systems/localtapiola",
-      "label": "LocalTapiola Duet D: 12 / C: 33 Repository LocalTapiola Duet D: 12 / C: 33"
+      "label": "LocalTapiola Duet D: 12 / C: 33 Repository LocalTapiola Duet D: 12 / C: 33",
+      "image": "/assets/catalog/design-systems--localtapiola.svg",
+      "imageAlt": "LocalTapiola Duet D: 12 / C: 33 Repository LocalTapiola Duet D: 12 / C: 33",
+      "foundationsCount": 12,
+      "componentsCount": 33
     },
     {
       "href": "/design-systems/maersk",
-      "label": "Maersk Design System D: 13 / C: 36 Maersk Design System D: 13 / C: 36"
+      "label": "Maersk Design System D: 13 / C: 36 Maersk Design System D: 13 / C: 36",
+      "image": "/assets/catalog/design-systems--maersk.svg",
+      "imageAlt": "Maersk Design System D: 13 / C: 36 Maersk Design System D: 13 / C: 36",
+      "foundationsCount": 13,
+      "componentsCount": 36
     },
     {
       "href": "/design-systems/astryx",
-      "label": "Meta Astryx D: 15 / C: 40 Repository Meta Astryx D: 15 / C: 40"
+      "label": "Meta Astryx D: 15 / C: 40 Repository Meta Astryx D: 15 / C: 40",
+      "image": "/assets/catalog/design-systems--astryx.svg",
+      "imageAlt": "Meta Astryx D: 15 / C: 40 Repository Meta Astryx D: 15 / C: 40",
+      "foundationsCount": 15,
+      "componentsCount": 40
     },
     {
       "href": "/design-systems/michelin",
-      "label": "Michelin Motion D: 12 / C: 26 Repository Michelin Motion D: 12 / C: 26"
+      "label": "Michelin Motion D: 12 / C: 26 Repository Michelin Motion D: 12 / C: 26",
+      "image": "/assets/catalog/design-systems--michelin.png",
+      "imageAlt": "Michelin Motion D: 12 / C: 26 Repository Michelin Motion D: 12 / C: 26",
+      "foundationsCount": 12,
+      "componentsCount": 26
     },
     {
       "href": "/design-systems/mondaycom",
-      "label": "Monday.com Vibe D: 11 / C: 31 Figma Repository Storybook Monday.com Vibe D: 11 / C: 31"
+      "label": "Monday.com Vibe D: 11 / C: 31 Figma Repository Storybook Monday.com Vibe D: 11 / C: 31",
+      "image": "/assets/catalog/design-systems--mondaycom.svg",
+      "imageAlt": "Monday.com Vibe D: 11 / C: 31 Figma Repository Storybook Monday.com Vibe D: 11 / C: 31",
+      "foundationsCount": 11,
+      "componentsCount": 31
     },
     {
       "href": "/design-systems/mongodb",
-      "label": "MongoDB LeafyGreen D: 8 / C: 28 Repository Storybook MongoDB LeafyGreen D: 8 / C: 28"
+      "label": "MongoDB LeafyGreen D: 8 / C: 28 Repository Storybook MongoDB LeafyGreen D: 8 / C: 28",
+      "image": "/assets/catalog/design-systems--mongodb.svg",
+      "imageAlt": "MongoDB LeafyGreen D: 8 / C: 28 Repository Storybook MongoDB LeafyGreen D: 8 / C: 28",
+      "foundationsCount": 8,
+      "componentsCount": 28
     },
     {
       "href": "/design-systems/morningstar",
-      "label": "Morningstar Design System D: 11 / C: 31 Morningstar Design System D: 11 / C: 31"
+      "label": "Morningstar Design System D: 11 / C: 31 Morningstar Design System D: 11 / C: 31",
+      "image": "/assets/catalog/design-systems--morningstar.svg",
+      "imageAlt": "Morningstar Design System D: 11 / C: 31 Morningstar Design System D: 11 / C: 31",
+      "foundationsCount": 11,
+      "componentsCount": 31
     },
     {
       "href": "/design-systems/motorway",
-      "label": "Motorway Highway Code D: 10 / C: 18 Storybook Motorway Highway Code D: 10 / C: 18"
+      "label": "Motorway Highway Code D: 10 / C: 18 Storybook Motorway Highway Code D: 10 / C: 18",
+      "image": "/assets/catalog/design-systems--motorway.svg",
+      "imageAlt": "Motorway Highway Code D: 10 / C: 18 Storybook Motorway Highway Code D: 10 / C: 18",
+      "foundationsCount": 10,
+      "componentsCount": 18
     },
     {
       "href": "/design-systems/mozilla",
-      "label": "Mozilla Protocol D: 6 / C: 18 Repository Mozilla Protocol D: 6 / C: 18"
+      "label": "Mozilla Protocol D: 6 / C: 18 Repository Mozilla Protocol D: 6 / C: 18",
+      "image": "/assets/catalog/design-systems--mozilla.svg",
+      "imageAlt": "Mozilla Protocol D: 6 / C: 18 Repository Mozilla Protocol D: 6 / C: 18",
+      "foundationsCount": 6,
+      "componentsCount": 18
     },
     {
       "href": "/design-systems/nordhealth",
-      "label": "Nordhealth Design System D: 10 / C: 32 Repository Nordhealth Design System D: 10 / C: 32"
+      "label": "Nordhealth Design System D: 10 / C: 32 Repository Nordhealth Design System D: 10 / C: 32",
+      "image": "/assets/catalog/design-systems--nordhealth.svg",
+      "imageAlt": "Nordhealth Design System D: 10 / C: 32 Repository Nordhealth Design System D: 10 / C: 32",
+      "foundationsCount": 10,
+      "componentsCount": 32
     },
     {
       "href": "/design-systems/ns-dutch-railways",
-      "label": "NS Tractie D: 12 / C: 37 Storybook NS Tractie D: 12 / C: 37"
+      "label": "NS Tractie D: 12 / C: 37 Storybook NS Tractie D: 12 / C: 37",
+      "image": "/assets/catalog/design-systems--ns-dutch-railways.svg",
+      "imageAlt": "NS Tractie D: 12 / C: 37 Storybook NS Tractie D: 12 / C: 37",
+      "foundationsCount": 12,
+      "componentsCount": 37
     },
     {
       "href": "/design-systems/nsw",
-      "label": "NSW Design System D: 7 / C: 22 Figma Repository NSW Design System D: 7 / C: 22"
+      "label": "NSW Design System D: 7 / C: 22 Figma Repository NSW Design System D: 7 / C: 22",
+      "image": "/assets/catalog/design-systems--nsw.svg",
+      "imageAlt": "NSW Design System D: 7 / C: 22 Figma Repository NSW Design System D: 7 / C: 22",
+      "foundationsCount": 7,
+      "componentsCount": 22
     },
     {
       "href": "/design-systems/nysds",
-      "label": "NYS Design System D: 9 / C: 18 Figma Repository NYS Design System D: 9 / C: 18"
+      "label": "NYS Design System D: 9 / C: 18 Figma Repository NYS Design System D: 9 / C: 18",
+      "image": "/assets/catalog/design-systems--nysds.svg",
+      "imageAlt": "NYS Design System D: 9 / C: 18 Figma Repository NYS Design System D: 9 / C: 18",
+      "foundationsCount": 9,
+      "componentsCount": 18
     },
     {
       "href": "/design-systems/ontario",
-      "label": "Ontario Design System D: 5 / C: 18 Repository Ontario Design System D: 5 / C: 18"
+      "label": "Ontario Design System D: 5 / C: 18 Repository Ontario Design System D: 5 / C: 18",
+      "image": "/assets/catalog/design-systems--ontario.svg",
+      "imageAlt": "Ontario Design System D: 5 / C: 18 Repository Ontario Design System D: 5 / C: 18",
+      "foundationsCount": 5,
+      "componentsCount": 18
     },
     {
       "href": "/design-systems/orange",
-      "label": "Orange Design System D: 12 / C: 26 Repository Orange Design System D: 12 / C: 26"
+      "label": "Orange Design System D: 12 / C: 26 Repository Orange Design System D: 12 / C: 26",
+      "image": "/assets/catalog/design-systems--orange.svg",
+      "imageAlt": "Orange Design System D: 12 / C: 26 Repository Orange Design System D: 12 / C: 26",
+      "foundationsCount": 12,
+      "componentsCount": 26
     },
     {
       "href": "/design-systems/palantir",
-      "label": "Palantir Blueprint D: 6 / C: 32 Repository Palantir Blueprint D: 6 / C: 32"
+      "label": "Palantir Blueprint D: 6 / C: 32 Repository Palantir Blueprint D: 6 / C: 32",
+      "image": "/assets/catalog/design-systems--palantir.svg",
+      "imageAlt": "Palantir Blueprint D: 6 / C: 32 Repository Palantir Blueprint D: 6 / C: 32",
+      "foundationsCount": 6,
+      "componentsCount": 32
     },
     {
       "href": "/design-systems/pluralsight",
-      "label": "Pluralsight Design System D: 7 / C: 33 Repository Pluralsight Design System D: 7 / C: 33"
+      "label": "Pluralsight Design System D: 7 / C: 33 Repository Pluralsight Design System D: 7 / C: 33",
+      "image": "/assets/catalog/design-systems--pluralsight.svg",
+      "imageAlt": "Pluralsight Design System D: 7 / C: 33 Repository Pluralsight Design System D: 7 / C: 33",
+      "foundationsCount": 7,
+      "componentsCount": 33
     },
     {
       "href": "/design-systems/porsche",
-      "label": "Porsche Design System D: 12 / C: 25 Figma Repository Porsche Design System D: 12 / C: 25"
+      "label": "Porsche Design System D: 12 / C: 25 Figma Repository Porsche Design System D: 12 / C: 25",
+      "image": "/assets/catalog/design-systems--porsche.jpg",
+      "imageAlt": "Porsche Design System D: 12 / C: 25 Figma Repository Porsche Design System D: 12 / C: 25",
+      "foundationsCount": 12,
+      "componentsCount": 25
     },
     {
       "href": "/design-systems/power",
-      "label": "Power Playbook D: 10 / C: 25 Figma Repository Power Playbook D: 10 / C: 25"
+      "label": "Power Playbook D: 10 / C: 25 Figma Repository Power Playbook D: 10 / C: 25",
+      "image": "/assets/catalog/design-systems--power.svg",
+      "imageAlt": "Power Playbook D: 10 / C: 25 Figma Repository Power Playbook D: 10 / C: 25",
+      "foundationsCount": 10,
+      "componentsCount": 25
     },
     {
       "href": "/design-systems/razorpay",
-      "label": "Razorpay Blade D: 10 / C: 29 Figma Repository Razorpay Blade D: 10 / C: 29"
+      "label": "Razorpay Blade D: 10 / C: 29 Figma Repository Razorpay Blade D: 10 / C: 29",
+      "image": "/assets/catalog/design-systems--razorpay.svg",
+      "imageAlt": "Razorpay Blade D: 10 / C: 29 Figma Repository Razorpay Blade D: 10 / C: 29",
+      "foundationsCount": 10,
+      "componentsCount": 29
     },
     {
       "href": "/design-systems/redhat",
-      "label": "Red Hat PatternFly D: 11 / C: 41 Repository Red Hat PatternFly D: 11 / C: 41"
+      "label": "Red Hat PatternFly D: 11 / C: 41 Repository Red Hat PatternFly D: 11 / C: 41",
+      "image": "/assets/catalog/design-systems--redhat.svg",
+      "imageAlt": "Red Hat PatternFly D: 11 / C: 41 Repository Red Hat PatternFly D: 11 / C: 41",
+      "foundationsCount": 11,
+      "componentsCount": 41
     },
     {
       "href": "/design-systems/rei",
-      "label": "Rei Cedar D: 16 / C: 22 Figma Repository Rei Cedar D: 16 / C: 22"
+      "label": "Rei Cedar D: 16 / C: 22 Figma Repository Rei Cedar D: 16 / C: 22",
+      "image": "/assets/catalog/design-systems--rei.svg",
+      "imageAlt": "Rei Cedar D: 16 / C: 22 Figma Repository Rei Cedar D: 16 / C: 22",
+      "foundationsCount": 16,
+      "componentsCount": 22
     },
     {
       "href": "/design-systems/salesforce",
-      "label": "Salesforce Lightning D: 18 / C: 33 Figma Repository Storybook Salesforce Lightning D: 18 / C: 33"
+      "label": "Salesforce Lightning D: 18 / C: 33 Figma Repository Storybook Salesforce Lightning D: 18 / C: 33",
+      "image": "/assets/catalog/design-systems--salesforce.svg",
+      "imageAlt": "Salesforce Lightning D: 18 / C: 33 Figma Repository Storybook Salesforce Lightning D: 18 / C: 33",
+      "foundationsCount": 18,
+      "componentsCount": 33
     },
     {
       "href": "/design-systems/samsung",
-      "label": "Samsung One UI D: 9 / C: 8 Samsung One UI D: 9 / C: 8"
+      "label": "Samsung One UI D: 9 / C: 8 Samsung One UI D: 9 / C: 8",
+      "image": "/assets/catalog/design-systems--samsung.svg",
+      "imageAlt": "Samsung One UI D: 9 / C: 8 Samsung One UI D: 9 / C: 8",
+      "foundationsCount": 9,
+      "componentsCount": 8
     },
     {
       "href": "/design-systems/sap",
-      "label": "SAP Fiori D: 14 / C: 34 Figma Repository SAP Fiori D: 14 / C: 34"
+      "label": "SAP Fiori D: 14 / C: 34 Figma Repository SAP Fiori D: 14 / C: 34",
+      "image": "/assets/catalog/design-systems--sap.svg",
+      "imageAlt": "SAP Fiori D: 14 / C: 34 Figma Repository SAP Fiori D: 14 / C: 34",
+      "foundationsCount": 14,
+      "componentsCount": 34
     },
     {
       "href": "/design-systems/seek",
-      "label": "Seek Braid D: 5 / C: 24 Repository Seek Braid D: 5 / C: 24"
+      "label": "Seek Braid D: 5 / C: 24 Repository Seek Braid D: 5 / C: 24",
+      "image": "/assets/catalog/design-systems--seek.svg",
+      "imageAlt": "Seek Braid D: 5 / C: 24 Repository Seek Braid D: 5 / C: 24",
+      "foundationsCount": 5,
+      "componentsCount": 24
     },
     {
       "href": "/design-systems/segment",
-      "label": "Segment Evergreen D: 10 / C: 24 Figma Repository Segment Evergreen D: 10 / C: 24"
+      "label": "Segment Evergreen D: 10 / C: 24 Figma Repository Segment Evergreen D: 10 / C: 24",
+      "image": "/assets/catalog/design-systems--segment.svg",
+      "imageAlt": "Segment Evergreen D: 10 / C: 24 Figma Repository Segment Evergreen D: 10 / C: 24",
+      "foundationsCount": 10,
+      "componentsCount": 24
     },
     {
       "href": "/design-systems/servicenow",
-      "label": "ServiceNow Horizon D: 14 / C: 26 Figma ServiceNow Horizon D: 14 / C: 26"
+      "label": "ServiceNow Horizon D: 14 / C: 26 Figma ServiceNow Horizon D: 14 / C: 26",
+      "image": "/assets/catalog/design-systems--servicenow.svg",
+      "imageAlt": "ServiceNow Horizon D: 14 / C: 26 Figma ServiceNow Horizon D: 14 / C: 26",
+      "foundationsCount": 14,
+      "componentsCount": 26
     },
     {
       "href": "/design-systems/shopify",
-      "label": "Shopify Polaris D: 18 / C: 36 Figma Repository Shopify Polaris D: 18 / C: 36"
+      "label": "Shopify Polaris D: 18 / C: 36 Figma Repository Shopify Polaris D: 18 / C: 36",
+      "image": "/assets/catalog/design-systems--shopify.svg",
+      "imageAlt": "Shopify Polaris D: 18 / C: 36 Figma Repository Shopify Polaris D: 18 / C: 36",
+      "foundationsCount": 18,
+      "componentsCount": 36
     },
     {
       "href": "/design-systems/sigma",
-      "label": "Sigma Design System D: 7 / C: 21 Figma Sigma Design System D: 7 / C: 21"
+      "label": "Sigma Design System D: 7 / C: 21 Figma Sigma Design System D: 7 / C: 21",
+      "image": "/assets/catalog/design-systems--sigma.svg",
+      "imageAlt": "Sigma Design System D: 7 / C: 21 Figma Sigma Design System D: 7 / C: 21",
+      "foundationsCount": 7,
+      "componentsCount": 21
     },
     {
       "href": "/design-systems/skoda",
-      "label": "Skoda Flow D: 9 / C: 21 Storybook Skoda Flow D: 9 / C: 21"
+      "label": "Skoda Flow D: 9 / C: 21 Storybook Skoda Flow D: 9 / C: 21",
+      "image": "/assets/catalog/design-systems--skoda.svg",
+      "imageAlt": "Skoda Flow D: 9 / C: 21 Storybook Skoda Flow D: 9 / C: 21",
+      "foundationsCount": 9,
+      "componentsCount": 21
     },
     {
       "href": "/design-systems/sproutsocial",
-      "label": "Sprout Social Seeds D: 13 / C: 29 Repository Sprout Social Seeds D: 13 / C: 29"
+      "label": "Sprout Social Seeds D: 13 / C: 29 Repository Sprout Social Seeds D: 13 / C: 29",
+      "image": "/assets/catalog/design-systems--sproutsocial.svg",
+      "imageAlt": "Sprout Social Seeds D: 13 / C: 29 Repository Sprout Social Seeds D: 13 / C: 29",
+      "foundationsCount": 13,
+      "componentsCount": 29
     },
     {
       "href": "/design-systems/sumup",
-      "label": "SumUp Circuit D: 6 / C: 26 Repository Storybook SumUp Circuit D: 6 / C: 26"
+      "label": "SumUp Circuit D: 6 / C: 26 Repository Storybook SumUp Circuit D: 6 / C: 26",
+      "image": "/assets/catalog/design-systems--sumup.svg",
+      "imageAlt": "SumUp Circuit D: 6 / C: 26 Repository Storybook SumUp Circuit D: 6 / C: 26",
+      "foundationsCount": 6,
+      "componentsCount": 26
     },
     {
       "href": "/design-systems/sunrise",
-      "label": "Sunrise Solar D: 8 / C: 27 Sunrise Solar D: 8 / C: 27"
+      "label": "Sunrise Solar D: 8 / C: 27 Sunrise Solar D: 8 / C: 27",
+      "image": "/assets/catalog/design-systems--sunrise.svg",
+      "imageAlt": "Sunrise Solar D: 8 / C: 27 Sunrise Solar D: 8 / C: 27",
+      "foundationsCount": 8,
+      "componentsCount": 27
     },
     {
       "href": "/design-systems/tailwind",
-      "label": "Tailwind Framework D: 11 / C: 27 Figma Repository Tailwind Framework D: 11 / C: 27"
+      "label": "Tailwind Framework D: 11 / C: 27 Figma Repository Tailwind Framework D: 11 / C: 27",
+      "image": "/assets/catalog/design-systems--tailwind.svg",
+      "imageAlt": "Tailwind Framework D: 11 / C: 27 Figma Repository Tailwind Framework D: 11 / C: 27",
+      "foundationsCount": 11,
+      "componentsCount": 27
     },
     {
       "href": "/design-systems/teamleader",
-      "label": "Teamleader Ahoy D: 13 / C: 24 Figma Repository Storybook Teamleader Ahoy D: 13 / C: 24"
+      "label": "Teamleader Ahoy D: 13 / C: 24 Figma Repository Storybook Teamleader Ahoy D: 13 / C: 24",
+      "image": "/assets/catalog/design-systems--teamleader.svg",
+      "imageAlt": "Teamleader Ahoy D: 13 / C: 24 Figma Repository Storybook Teamleader Ahoy D: 13 / C: 24",
+      "foundationsCount": 13,
+      "componentsCount": 24
     },
     {
       "href": "/design-systems/thumbtack",
-      "label": "Thumbtack Thumbprint D: 12 / C: 23 Repository Thumbtack Thumbprint D: 12 / C: 23"
+      "label": "Thumbtack Thumbprint D: 12 / C: 23 Repository Thumbtack Thumbprint D: 12 / C: 23",
+      "image": "/assets/catalog/design-systems--thumbtack.svg",
+      "imageAlt": "Thumbtack Thumbprint D: 12 / C: 23 Repository Thumbtack Thumbprint D: 12 / C: 23",
+      "foundationsCount": 12,
+      "componentsCount": 23
     },
     {
       "href": "/design-systems/twilio",
-      "label": "Twilio Paste D: 17 / C: 32 Figma Repository Storybook Twilio Paste D: 17 / C: 32"
+      "label": "Twilio Paste D: 17 / C: 32 Figma Repository Storybook Twilio Paste D: 17 / C: 32",
+      "image": "/assets/catalog/design-systems--twilio.svg",
+      "imageAlt": "Twilio Paste D: 17 / C: 32 Figma Repository Storybook Twilio Paste D: 17 / C: 32",
+      "foundationsCount": 17,
+      "componentsCount": 32
     },
     {
       "href": "/design-systems/uswds",
-      "label": "U.S. Web Design System D: 14 / C: 26 Figma Repository U.S. Web Design System D: 14 / C: 26"
+      "label": "U.S. Web Design System D: 14 / C: 26 Figma Repository U.S. Web Design System D: 14 / C: 26",
+      "image": "/assets/catalog/design-systems--uswds.png",
+      "imageAlt": "U.S. Web Design System D: 14 / C: 26 Figma Repository U.S. Web Design System D: 14 / C: 26",
+      "foundationsCount": 14,
+      "componentsCount": 26
     },
     {
       "href": "/design-systems/uae",
-      "label": "UAE Design System D: 10 / C: 25 Repository UAE Design System D: 10 / C: 25"
+      "label": "UAE Design System D: 10 / C: 25 Repository UAE Design System D: 10 / C: 25",
+      "image": "/assets/catalog/design-systems--uae.svg",
+      "imageAlt": "UAE Design System D: 10 / C: 25 Repository UAE Design System D: 10 / C: 25",
+      "foundationsCount": 10,
+      "componentsCount": 25
     },
     {
       "href": "/design-systems/uber",
-      "label": "Uber Base D: 18 / C: 37 Figma Repository Uber Base D: 18 / C: 37"
+      "label": "Uber Base D: 18 / C: 37 Figma Repository Uber Base D: 18 / C: 37",
+      "image": "/assets/catalog/design-systems--uber.svg",
+      "imageAlt": "Uber Base D: 18 / C: 37 Figma Repository Uber Base D: 18 / C: 37",
+      "foundationsCount": 18,
+      "componentsCount": 37
     },
     {
       "href": "/design-systems/vercel",
-      "label": "Vercel Geist D: 5 / C: 29 Vercel Geist D: 5 / C: 29"
+      "label": "Vercel Geist D: 5 / C: 29 Vercel Geist D: 5 / C: 29",
+      "image": "/assets/catalog/design-systems--vercel.svg",
+      "imageAlt": "Vercel Geist D: 5 / C: 29 Vercel Geist D: 5 / C: 29",
+      "foundationsCount": 5,
+      "componentsCount": 29
     },
     {
       "href": "/design-systems/visa",
-      "label": "Visa Design System D: 14 / C: 31 Figma Repository Visa Design System D: 14 / C: 31"
+      "label": "Visa Design System D: 14 / C: 31 Figma Repository Visa Design System D: 14 / C: 31",
+      "image": "/assets/catalog/design-systems--visa.svg",
+      "imageAlt": "Visa Design System D: 14 / C: 31 Figma Repository Visa Design System D: 14 / C: 31",
+      "foundationsCount": 14,
+      "componentsCount": 31
     },
     {
       "href": "/design-systems/vts",
-      "label": "VTS Terra D: 5 / C: 22 VTS Terra D: 5 / C: 22"
+      "label": "VTS Terra D: 5 / C: 22 VTS Terra D: 5 / C: 22",
+      "image": "/assets/catalog/design-systems--vts.svg",
+      "imageAlt": "VTS Terra D: 5 / C: 22 VTS Terra D: 5 / C: 22",
+      "foundationsCount": 5,
+      "componentsCount": 22
     },
     {
       "href": "/design-systems/washingtonpost",
-      "label": "Washington Post Design System D: 14 / C: 23 Figma Washington Post Design System D: 14 / C: 23"
+      "label": "Washington Post Design System D: 14 / C: 23 Figma Washington Post Design System D: 14 / C: 23",
+      "image": "/assets/catalog/design-systems--washingtonpost.svg",
+      "imageAlt": "Washington Post Design System D: 14 / C: 23 Figma Washington Post Design System D: 14 / C: 23",
+      "foundationsCount": 14,
+      "componentsCount": 23
     },
     {
       "href": "/design-systems/wikimedia",
-      "label": "Wikimedia Codex D: 12 / C: 23 Figma Repository Wikimedia Codex D: 12 / C: 23"
+      "label": "Wikimedia Codex D: 12 / C: 23 Figma Repository Wikimedia Codex D: 12 / C: 23",
+      "image": "/assets/catalog/design-systems--wikimedia.svg",
+      "imageAlt": "Wikimedia Codex D: 12 / C: 23 Figma Repository Wikimedia Codex D: 12 / C: 23",
+      "foundationsCount": 12,
+      "componentsCount": 23
     },
     {
       "href": "/design-systems/wonderflow",
-      "label": "Wonderflow Wanda D: 10 / C: 26 Repository Storybook Wonderflow Wanda D: 10 / C: 26"
+      "label": "Wonderflow Wanda D: 10 / C: 26 Repository Storybook Wonderflow Wanda D: 10 / C: 26",
+      "image": "/assets/catalog/design-systems--wonderflow.svg",
+      "imageAlt": "Wonderflow Wanda D: 10 / C: 26 Repository Storybook Wonderflow Wanda D: 10 / C: 26",
+      "foundationsCount": 10,
+      "componentsCount": 26
     },
     {
       "href": "/design-systems/workday",
-      "label": "Workday Canvas D: 16 / C: 24 Repository Storybook Workday Canvas D: 16 / C: 24"
+      "label": "Workday Canvas D: 16 / C: 24 Repository Storybook Workday Canvas D: 16 / C: 24",
+      "image": "/assets/catalog/design-systems--workday.svg",
+      "imageAlt": "Workday Canvas D: 16 / C: 24 Repository Storybook Workday Canvas D: 16 / C: 24",
+      "foundationsCount": 16,
+      "componentsCount": 24
     },
     {
       "href": "/design-systems/workos",
-      "label": "WorkOS Radix D: 12 / C: 19 Figma Repository WorkOS Radix D: 12 / C: 19"
+      "label": "WorkOS Radix D: 12 / C: 19 Figma Repository WorkOS Radix D: 12 / C: 19",
+      "image": "/assets/catalog/design-systems--workos.svg",
+      "imageAlt": "WorkOS Radix D: 12 / C: 19 Figma Repository WorkOS Radix D: 12 / C: 19",
+      "foundationsCount": 12,
+      "componentsCount": 19
     },
     {
       "href": "/design-systems/zendesk",
-      "label": "Zendesk Garden D: 9 / C: 27 Figma Repository Zendesk Garden D: 9 / C: 27"
+      "label": "Zendesk Garden D: 9 / C: 27 Figma Repository Zendesk Garden D: 9 / C: 27",
+      "image": "/assets/catalog/design-systems--zendesk.svg",
+      "imageAlt": "Zendesk Garden D: 9 / C: 27 Figma Repository Zendesk Garden D: 9 / C: 27",
+      "foundationsCount": 9,
+      "componentsCount": 27
     }
   ],
   "directories": [
@@ -512,27 +890,33 @@
   "components": [
     {
       "href": "/components/alert-banner",
-      "label": "58 Alert banner"
+      "label": "58 Alert banner",
+      "examplesCount": 58
     },
     {
       "href": "/components/button",
-      "label": "69 Button"
+      "label": "69 Button",
+      "examplesCount": 69
     },
     {
       "href": "/components/checkbox",
-      "label": "67 Checkbox"
+      "label": "67 Checkbox",
+      "examplesCount": 67
     },
     {
       "href": "/components/tabs",
-      "label": "64 Tabs"
+      "label": "64 Tabs",
+      "examplesCount": 64
     },
     {
       "href": "/components/text-field",
-      "label": "68 Text field"
+      "label": "68 Text field",
+      "examplesCount": 68
     },
     {
       "href": "/components/switch",
-      "label": "59 Switch"
+      "label": "59 Switch",
+      "examplesCount": 59
     },
     {
       "href": "/components/accordion",
@@ -734,125 +1118,208 @@
   "articles": [
     {
       "href": "/articles/how-to-create-a-design-system-with-ai-tools",
-      "label": "Cover for the article on creating a design system with AI tools How to create a design system with AI tools Design System Nov 14, 2026"
+      "label": "Cover for the article on creating a design system with AI tools How to create a design system with AI tools Design System Nov 14, 2026",
+      "image": "/assets/catalog/articles--how-to-create-a-design-system-with-ai-tools.png",
+      "imageAlt": "Cover for the article on creating a design system with AI tools",
+      "date": "Nov 14, 2026"
     },
     {
       "href": "/articles/how-to-create-a-design-system-in-figma",
-      "label": "How to create a design system in Figma that scales Figma Aug 10, 2026"
+      "label": "How to create a design system in Figma that scales Figma Aug 10, 2026",
+      "image": "/assets/catalog/articles--how-to-create-a-design-system-in-figma.png",
+      "imageAlt": "How to create a design system in Figma that scales Figma Aug 10, 2026",
+      "date": "Aug 10, 2026"
     },
     {
       "href": "/articles/repeatable-ai-design-system-workflows",
-      "label": "Cover for the article on repeatable AI-prompt workflows in design systems Why a good AI prompt is not yet a repeatable design-system workflow AI-ready Design System Jul 27, 2026"
+      "label": "Cover for the article on repeatable AI-prompt workflows in design systems Why a good AI prompt is not yet a repeatable design-system workflow AI-ready Design System Jul 27, 2026",
+      "image": "/assets/catalog/articles--repeatable-ai-design-system-workflows.png",
+      "imageAlt": "Cover for the article on repeatable AI-prompt workflows in design systems",
+      "date": "Jul 27, 2026"
     },
     {
       "href": "/articles/design-tokens-system-data",
-      "label": "Cover for the article on when a token library becomes usable system data When does a token library become usable system data? AI-ready Design System Jul 14, 2026"
+      "label": "Cover for the article on when a token library becomes usable system data When does a token library become usable system data? AI-ready Design System Jul 14, 2026",
+      "image": "/assets/catalog/articles--design-tokens-system-data.png",
+      "imageAlt": "Cover for the article on when a token library becomes usable system data",
+      "date": "Jul 14, 2026"
     },
     {
       "href": "/articles/reusable-assets-system-context",
-      "label": "What turns reusable assets into usable system context AI-ready Design System Jun 29, 2026"
+      "label": "What turns reusable assets into usable system context AI-ready Design System Jun 29, 2026",
+      "image": "/assets/catalog/articles--reusable-assets-system-context.png",
+      "imageAlt": "What turns reusable assets into usable system context AI-ready Design System Jun 29, 2026",
+      "date": "Jun 29, 2026"
     },
     {
       "href": "/articles/ai-design-system-context",
-      "label": "Why AI sees your design system but does not understand it AI-ready Design System Jun 15, 2026"
+      "label": "Why AI sees your design system but does not understand it AI-ready Design System Jun 15, 2026",
+      "image": "/assets/catalog/articles--ai-design-system-context.png",
+      "imageAlt": "Why AI sees your design system but does not understand it AI-ready Design System Jun 15, 2026",
+      "date": "Jun 15, 2026"
     },
     {
       "href": "/articles/ai-guess-zones-design-system",
-      "label": "Cover for the article on where AI starts guessing in a design system Where AI starts guessing first in your design system AI-ready Design System May 30, 2026"
+      "label": "Cover for the article on where AI starts guessing in a design system Where AI starts guessing first in your design system AI-ready Design System May 30, 2026",
+      "image": "/assets/catalog/articles--ai-guess-zones-design-system.png",
+      "imageAlt": "Cover for the article on where AI starts guessing in a design system",
+      "date": "May 30, 2026"
     },
     {
       "href": "/articles/ai-ready-design-system",
-      "label": "Cover for the article AI-ready design systems AI-ready design systems: how to build a system that works for people, code, and AI AI-ready Design System May 14, 2026"
+      "label": "Cover for the article AI-ready design systems AI-ready design systems: how to build a system that works for people, code, and AI AI-ready Design System May 14, 2026",
+      "image": "/assets/catalog/articles--ai-ready-design-system.png",
+      "imageAlt": "Cover for the article AI-ready design systems",
+      "date": "May 14, 2026"
     },
     {
       "href": "/articles/11-best-design-system-examples-in-2026",
-      "label": "11 best design system examples in 2027 11 best Design System examples in 2027 Design System Feb 27, 2026"
+      "label": "11 best design system examples in 2027 11 best Design System examples in 2027 Design System Feb 27, 2026",
+      "image": "/assets/catalog/articles--11-best-design-system-examples-in-2026.png",
+      "imageAlt": "11 best design system examples in 2027",
+      "date": "Feb 27, 2026"
     },
     {
       "href": "/articles/typography-system-101-a-step-by-step-guide",
-      "label": "Typography Systems in UI/UX Design by Design Systems Surf Typography System 101: a Step‑by‑Step Guide Typography Feb 18, 2026"
+      "label": "Typography Systems in UI/UX Design by Design Systems Surf Typography System 101: a Step‑by‑Step Guide Typography Feb 18, 2026",
+      "image": "/assets/catalog/articles--typography-system-101-a-step-by-step-guide.png",
+      "imageAlt": "Typography Systems in UI/UX Design by Design Systems Surf",
+      "date": "Feb 18, 2026"
     },
     {
       "href": "/articles/do-you-have-a-typography-system-or-just-text-styles",
-      "label": "Do you have a Typography System or just text styles? Typography Jan 12, 2026"
+      "label": "Do you have a Typography System or just text styles? Typography Jan 12, 2026",
+      "image": "/assets/catalog/articles--do-you-have-a-typography-system-or-just-text-styles.png",
+      "imageAlt": "Do you have a Typography System or just text styles? Typography Jan 12, 2026",
+      "date": "Jan 12, 2026"
     },
     {
       "href": "/articles/how-we-went-from-style-guides-to-real-design-systems",
-      "label": "How we went from Style Guides to real Design Systems How we went from Style Guides to real Design Systems Design System Nov 25, 2025"
+      "label": "How we went from Style Guides to real Design Systems How we went from Style Guides to real Design Systems Design System Nov 25, 2025",
+      "image": "/assets/catalog/articles--how-we-went-from-style-guides-to-real-design-systems.jpg",
+      "imageAlt": "How we went from Style Guides to real Design Systems",
+      "date": "Nov 25, 2025"
     },
     {
       "href": "/articles/how-does-a-design-system-help-to-scale-projects",
-      "label": "How does a Design System help to scale projects? Design System Nov 22, 2025"
+      "label": "How does a Design System help to scale projects? Design System Nov 22, 2025",
+      "image": "/assets/catalog/articles--how-does-a-design-system-help-to-scale-projects.jpg",
+      "imageAlt": "How does a Design System help to scale projects? Design System Nov 22, 2025",
+      "date": "Nov 22, 2025"
     },
     {
       "href": "/articles/what-is-a-design-system-and-why-is-it-needed",
-      "label": "What is a Design System and why is it needed? Design System Nov 9, 2025"
+      "label": "What is a Design System and why is it needed? Design System Nov 9, 2025",
+      "image": "/assets/catalog/articles--what-is-a-design-system-and-why-is-it-needed.jpg",
+      "imageAlt": "What is a Design System and why is it needed? Design System Nov 9, 2025",
+      "date": "Nov 9, 2025"
     },
     {
       "href": "/articles/how-to-kick-start-of-your-design-system-with-ai",
-      "label": "How to kick start of your Design System with AI AI Oct 28, 2025"
+      "label": "How to kick start of your Design System with AI AI Oct 28, 2025",
+      "image": "/assets/catalog/articles--how-to-kick-start-of-your-design-system-with-ai.jpg",
+      "imageAlt": "How to kick start of your Design System with AI AI Oct 28, 2025",
+      "date": "Oct 28, 2025"
     },
     {
       "href": "/articles/design-system-or-ui-kit-what-is-the-difference",
-      "label": "Design System or UI Kit: what is the difference? Design System Oct 21, 2025"
+      "label": "Design System or UI Kit: what is the difference? Design System Oct 21, 2025",
+      "image": "/assets/catalog/articles--design-system-or-ui-kit-what-is-the-difference.jpg",
+      "imageAlt": "Design System or UI Kit: what is the difference? Design System Oct 21, 2025",
+      "date": "Oct 21, 2025"
     },
     {
       "href": "/articles/depth-with-purpose-how-elevation-adds-realism-and-hierarchy",
-      "label": "Depth with purpose: how Elevation adds realism and hierarchy Elevation Oct 15, 2025"
+      "label": "Depth with purpose: how Elevation adds realism and hierarchy Elevation Oct 15, 2025",
+      "image": "/assets/catalog/articles--depth-with-purpose-how-elevation-adds-realism-and-hierarchy.jpg",
+      "imageAlt": "Depth with purpose: how Elevation adds realism and hierarchy Elevation Oct 15, 2025",
+      "date": "Oct 15, 2025"
     },
     {
       "href": "/articles/5-steps-to-creating-a-design-system-from-scratch",
-      "label": "5 steps to creating a Design System from scratch Design System Oct 7, 2025"
+      "label": "5 steps to creating a Design System from scratch Design System Oct 7, 2025",
+      "image": "/assets/catalog/articles--5-steps-to-creating-a-design-system-from-scratch.jpg",
+      "imageAlt": "5 steps to creating a Design System from scratch Design System Oct 7, 2025",
+      "date": "Oct 7, 2025"
     },
     {
       "href": "/articles/color-in-design-systems",
-      "label": "Color in Design Systems How Design Systems use Color to bring order and clarity Color Aug 20, 2025"
+      "label": "Color in Design Systems How Design Systems use Color to bring order and clarity Color Aug 20, 2025",
+      "image": "/assets/catalog/articles--color-in-design-systems.jpg",
+      "imageAlt": "Color in Design Systems",
+      "date": "Aug 20, 2025"
     },
     {
       "href": "/articles/more-than-just-fonts-the-anatomy-of-typography-in-design-systems",
-      "label": "Typography in Design Systems More than just fonts: the anatomy of Typography in Design Systems Typography Jul 7, 2025"
+      "label": "Typography in Design Systems More than just fonts: the anatomy of Typography in Design Systems Typography Jul 7, 2025",
+      "image": "/assets/catalog/articles--more-than-just-fonts-the-anatomy-of-typography-in-design-systems.png",
+      "imageAlt": "Typography in Design Systems",
+      "date": "Jul 7, 2025"
     },
     {
       "href": "/articles/one-stack-to-rule-them-all-figma-s-2025-power-suite-and-what-it-means-for-your-workflow",
-      "label": "Figma's new products release: Draw, Sites, Buzz, and Make One stack to rule them all: Figma’s 2025 power‑suite and what it means for your workflow Figma Jun 3, 2025"
+      "label": "Figma's new products release: Draw, Sites, Buzz, and Make One stack to rule them all: Figma’s 2025 power‑suite and what it means for your workflow Figma Jun 3, 2025",
+      "image": "/assets/catalog/articles--one-stack-to-rule-them-all-figma-s-2025-power-suite-and-what-it-means-for-your-workflow.png",
+      "imageAlt": "Figma's new products release: Draw, Sites, Buzz, and Make",
+      "date": "Jun 3, 2025"
     },
     {
       "href": "/articles/the-building-blocks-of-great-design-systems-5-essential-categories",
-      "label": "TOP Design Systems components The building blocks of great Design Systems: 5 essential categories Components May 19, 2025"
+      "label": "TOP Design Systems components The building blocks of great Design Systems: 5 essential categories Components May 19, 2025",
+      "image": "/assets/catalog/articles--the-building-blocks-of-great-design-systems-5-essential-categories.jpg",
+      "imageAlt": "TOP Design Systems components",
+      "date": "May 19, 2025"
     },
     {
       "href": "/articles/top-5-design-systems-you-might-ve-missed-but-shouldnt",
-      "label": "Top 5 Design Systems you might’ve missed Top 5 Design Systems you might’ve missed (but shouldn’t) Design System Apr 8, 2025"
+      "label": "Top 5 Design Systems you might’ve missed Top 5 Design Systems you might’ve missed (but shouldn’t) Design System Apr 8, 2025",
+      "image": "/assets/catalog/articles--top-5-design-systems-you-might-ve-missed-but-shouldnt.jpg",
+      "imageAlt": "Top 5 Design Systems you might’ve missed",
+      "date": "Apr 8, 2025"
     }
   ],
   "blueprints": [
     {
       "href": "/blueprints/checkbox",
-      "label": "Checkbox"
+      "label": "Checkbox",
+      "image": "/assets/catalog/blueprints--checkbox.png",
+      "imageAlt": "Checkbox"
     },
     {
       "href": "/blueprints/chip",
-      "label": "Chip"
+      "label": "Chip",
+      "image": "/assets/catalog/blueprints--chip.png",
+      "imageAlt": "Chip"
     },
     {
       "href": "/blueprints/radio-button",
-      "label": "Radio button"
+      "label": "Radio button",
+      "image": "/assets/catalog/blueprints--radio-button.png",
+      "imageAlt": "Radio button"
     },
     {
       "href": "/blueprints/segmented-control",
-      "label": "Segmented control"
+      "label": "Segmented control",
+      "image": "/assets/catalog/blueprints--segmented-control.png",
+      "imageAlt": "Segmented control"
     },
     {
       "href": "/blueprints/slider",
-      "label": "Slider"
+      "label": "Slider",
+      "image": "/assets/catalog/blueprints--slider.png",
+      "imageAlt": "Slider"
     },
     {
       "href": "/blueprints/switch",
-      "label": "Switch"
+      "label": "Switch",
+      "image": "/assets/catalog/blueprints--switch.png",
+      "imageAlt": "Switch"
     },
     {
       "href": "/blueprints/tabs",
-      "label": "Tabs"
+      "label": "Tabs",
+      "image": "/assets/catalog/blueprints--tabs.png",
+      "imageAlt": "Tabs"
     }
   ],
   "guides": [

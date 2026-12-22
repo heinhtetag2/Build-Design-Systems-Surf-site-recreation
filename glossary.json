@@ -1,0 +1,976 @@
+[
+  {
+    "slug": "accessibility",
+    "title": "Accessibility",
+    "number": "01",
+    "description": "Accessibility ensures designs are usable by people with disabilities, adhering to guidelines such as WCAG. It involves considering color contrast, screen readers, keyboard navigation, and more to create inclusive digital experiences for all users.",
+    "status": "Available in the Database",
+    "sources": "49 sources",
+    "related": [
+      {
+        "href": "/directories/accessibility",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/accessibility",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "atomic-design",
+    "title": "Atomic Design",
+    "number": "02",
+    "description": "Atomic Design is a methodology for creating Design Systems, organizing components hierarchically. It begins with the smallest elements (atoms) and builds up to molecules, organisms, templates, and pages, promoting scalability and consistency.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/design-system",
+        "label": "Design Systems"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/guides/atomic-design",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "atom",
+    "title": "Atom",
+    "number": "03",
+    "description": "Atom in Atomic Design refers to the smallest, indivisible elements of a design—like buttons, labels, or text fields. These are foundational components that, when combined, form more complex UI elements.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/atomic-design",
+        "label": "Atomic Design"
+      },
+      {
+        "href": "/components/button",
+        "label": "buttons"
+      },
+      {
+        "href": "/components/label",
+        "label": "labels"
+      },
+      {
+        "href": "/components/text-field",
+        "label": "text fields"
+      },
+      {
+        "href": "/components",
+        "label": "components"
+      }
+    ]
+  },
+  {
+    "slug": "breakpoints",
+    "title": "Breakpoints",
+    "number": "04",
+    "description": "Breakpoints define specific screen widths at which a design layout changes to provide a responsive experience. These are essential in responsive web design to ensure usability across devices like desktops, tablets, and smartphones.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/layout",
+        "label": "layout"
+      },
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      }
+    ]
+  },
+  {
+    "slug": "color-system",
+    "title": "Color system",
+    "number": "05",
+    "description": "Color system organizes a palette into semantically understandable and reusable values, with variations for different states and contexts. It ensures consistency across a UI and helps in achieving brand alignment and accessibility standards.",
+    "status": "Available in the Database",
+    "sources": "70 sources",
+    "related": [
+      {
+        "href": "/guides/accessibility",
+        "label": "accessibility"
+      },
+      {
+        "href": "/directories/color-system",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/color",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "component",
+    "title": "Component",
+    "number": "06",
+    "description": "Component is a reusable, self-contained UI element, like a button or card. It encapsulates HTML, CSS, and sometimes JavaScript functionality, enabling designers and developers to build modular and scalable interfaces.",
+    "status": "Available in the Database",
+    "sources": null,
+    "related": [
+      {
+        "href": "/components",
+        "label": "55 categories"
+      },
+      {
+        "href": "/components/button",
+        "label": "button"
+      },
+      {
+        "href": "/components/cards",
+        "label": "card"
+      },
+      {
+        "href": "/components",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/component",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "component-library",
+    "title": "Component library",
+    "number": "07",
+    "description": "Component library is a collection of pre-built, reusable UI components, each styled consistently according to a Design System. It streamlines the design and development process by promoting reuse and reducing design inconsistencies.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/guides/design-system",
+        "label": "Design System"
+      }
+    ]
+  },
+  {
+    "slug": "data-visualization",
+    "title": "Data visualization",
+    "number": "08",
+    "description": "Data visualization transforms complex data sets into visual formats like charts, graphs, and maps. It enables users to understand trends, patterns, and insights at a glance, aiding in decision-making and storytelling.",
+    "status": "Available in the Database",
+    "sources": null,
+    "related": [
+      {
+        "href": "/directories/data-visualization",
+        "label": "23 categories"
+      }
+    ]
+  },
+  {
+    "slug": "design-language",
+    "title": "Design language",
+    "number": "09",
+    "description": "Design language is a unified set of design principles, guidelines, and visual elements that ensure consistency across products. It encompasses typography, colors, icons, and patterns, shaping the overall user experience.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/typography",
+        "label": "typography"
+      },
+      {
+        "href": "/guides/color",
+        "label": "colors"
+      },
+      {
+        "href": "/guides/icons",
+        "label": "icons"
+      },
+      {
+        "href": "/guides/pattern",
+        "label": "patterns"
+      },
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      }
+    ]
+  },
+  {
+    "slug": "design-system",
+    "title": "Design System",
+    "number": "10",
+    "description": "Design System is a set of standards, components, and guidelines that provide a consistent design language across digital products. It promotes efficiency, scalability, and cohesion in design and development workflows.",
+    "status": "Available in the Database",
+    "sources": null,
+    "related": [
+      {
+        "href": "/design-systems",
+        "label": "94 sources"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/design-systems",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/design-system",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "design-system-principles",
+    "title": "Design System principles",
+    "number": "11",
+    "description": "Design System principles are foundational guidelines that shape the design and development of a system. They focus on consistency, scalability, usability, and accessibility, ensuring a unified user experience across platforms.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      },
+      {
+        "href": "/guides/accessibility",
+        "label": "accessibility"
+      },
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      }
+    ]
+  },
+  {
+    "slug": "design-token",
+    "title": "Design token",
+    "number": "12",
+    "description": "Design tokens are variables used to store design values such as colors, typography, spacing and other values. They ensure consistency across platforms by providing a Single Source of Truth for design-related properties in a system.",
+    "status": "Available in the Database",
+    "sources": "37 sources",
+    "related": [
+      {
+        "href": "/guides/color",
+        "label": "colors"
+      },
+      {
+        "href": "/guides/typography",
+        "label": "typography"
+      },
+      {
+        "href": "/guides/spacing",
+        "label": "spacing"
+      },
+      {
+        "href": "/guides/single-source-of-truth",
+        "label": "Single Source of Truth"
+      },
+      {
+        "href": "/directories/tokens",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/design-token",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "elevation",
+    "title": "Elevation",
+    "number": "13",
+    "description": "Elevation refers to the visual layering of UI elements through shadows or z-index, creating depth and hierarchy in design. It's commonly used in Material Design, Gitlab Pajamas, Atlassian Design System, Microsoft Fluent 2, and other Design Systems to indicate the importance and interactivity of elements.",
+    "status": "Available in the Database",
+    "sources": "32 sources",
+    "related": [
+      {
+        "href": "/design-systems/google",
+        "label": "Material Design"
+      },
+      {
+        "href": "/design-systems/gitlab",
+        "label": "Gitlab Pajamas"
+      },
+      {
+        "href": "/design-systems/atlassian",
+        "label": "Atlassian Design System"
+      },
+      {
+        "href": "/design-systems/microsoft",
+        "label": "Microsoft Fluent 2"
+      },
+      {
+        "href": "/guides/design-system",
+        "label": "Design Systems"
+      },
+      {
+        "href": "/directories/elevation",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/elevation",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "figma",
+    "title": "Figma",
+    "number": "14",
+    "description": "Figma is a web-based design and prototyping tool that allows teams to collaborate in real time. It supports the creation of UI/UX designs, prototyping, and Design System management, enhancing workflow efficiency.",
+    "status": "Available in the Database",
+    "sources": "31 sources",
+    "related": [
+      {
+        "href": "/guides/design-system",
+        "label": "Design System"
+      },
+      {
+        "href": "/directories/figma",
+        "label": "Database"
+      }
+    ]
+  },
+  {
+    "slug": "framework",
+    "title": "Framework",
+    "number": "15",
+    "description": "Framework is a pre-built structure of code and components that developers use to build applications. Popular front-end frameworks like React, Vue, and Angular simplify the development process by providing reusable solutions.",
+    "status": "",
+    "sources": null,
+    "related": []
+  },
+  {
+    "slug": "grid-system",
+    "title": "Grid system",
+    "number": "16",
+    "description": "Grid system is a layout framework that helps align and organize content on a page. It creates visual structure and balance, ensuring responsive, consistent designs across different devices and screen sizes.",
+    "status": "",
+    "sources": null,
+    "related": []
+  },
+  {
+    "slug": "icons",
+    "title": "Icons",
+    "number": "17",
+    "description": "Icons are small, graphic symbols used to represent actions, objects, or ideas. They improve user understanding by visually conveying meaning, often simplifying text-heavy interfaces and enhancing navigation.",
+    "status": "Available in the Database",
+    "sources": "62 sources",
+    "related": [
+      {
+        "href": "/directories/icons",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/icons",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "information-architecture",
+    "title": "Information architecture",
+    "number": "18",
+    "description": "Information architecture refers to the organization and structure of information within a product. It helps users find and navigate content efficiently, improving overall usability and user experience.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      },
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      }
+    ]
+  },
+  {
+    "slug": "layout",
+    "title": "Layout",
+    "number": "19",
+    "description": "Layout refers to the arrangement of elements on a page or screen. It ensures visual hierarchy, balance, and usability by organizing components in a way that supports user goals and aligns with the design's purpose.",
+    "status": "Available in the Database",
+    "sources": "45 sources",
+    "related": [
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/directories/layout",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/layout",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "material-design",
+    "title": "Material Design",
+    "number": "20",
+    "description": "Material Design is a design system created by Google that emphasizes consistency across devices. It uses principles like grid-based layouts, responsive animations, and depth effects like shadows to create intuitive user interfaces.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/design-systems/google",
+        "label": "Google"
+      },
+      {
+        "href": "/guides/layout",
+        "label": "layouts"
+      },
+      {
+        "href": "/guides/elevation",
+        "label": "depth effects"
+      },
+      {
+        "href": "/guides/user-interface",
+        "label": "user interfaces"
+      }
+    ]
+  },
+  {
+    "slug": "molecule",
+    "title": "Molecule",
+    "number": "21",
+    "description": "In Atomic Design, a molecule is a group of atoms combined to form a more complex UI element, such as a search form ( text field and button ). Molecules are the building blocks for more intricate components and organisms.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/atomic-design",
+        "label": "Atomic Design"
+      },
+      {
+        "href": "/components/form",
+        "label": "form"
+      },
+      {
+        "href": "/components/text-field",
+        "label": "text field"
+      },
+      {
+        "href": "/components/button",
+        "label": "button"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      }
+    ]
+  },
+  {
+    "slug": "motion",
+    "title": "Motion",
+    "number": "22",
+    "description": "Motion in design refers to the use of animation and transitions to create fluid interactions. It guides users through an interface, adds context, and enhances user experience by making digital environments feel more responsive.",
+    "status": "Available in the Database",
+    "sources": "30 sources",
+    "related": [
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      },
+      {
+        "href": "/directories/motion",
+        "label": "Database"
+      }
+    ]
+  },
+  {
+    "slug": "organism",
+    "title": "Organism",
+    "number": "23",
+    "description": "In Atomic Design, an organism is a relatively complex group of molecules that function together as a unit, like a navigation bar. It is one of the higher levels in the design hierarchy, built from smaller atomic units.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/atomic-design",
+        "label": "Atomic Design"
+      }
+    ]
+  },
+  {
+    "slug": "pattern",
+    "title": "Pattern",
+    "number": "24",
+    "description": "Pattern is a repeatable design solution to common user interface problems. It provides best practices and consistency across a product, improving usability and reducing cognitive load for users.",
+    "status": "Available in the Database",
+    "sources": "34 sources",
+    "related": [
+      {
+        "href": "/guides/user-interface",
+        "label": "user interface"
+      },
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      },
+      {
+        "href": "/directories/patterns",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/pattern",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "prototype",
+    "title": "Prototype",
+    "number": "25",
+    "description": "Prototype is interactive, low- to high-fidelity representations of a product. They simulate the user experience, allowing designers and stakeholders to test and refine interactions before full development begins.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      }
+    ]
+  },
+  {
+    "slug": "properties",
+    "title": "Properties",
+    "number": "26",
+    "description": "Properties in design refer to attributes assigned to elements, such as color, size, or typography. They are the building blocks of style, helping define how components look and behave across various states.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/color",
+        "label": "color"
+      },
+      {
+        "href": "/guides/typography",
+        "label": "typography"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/directories/states",
+        "label": "states"
+      }
+    ]
+  },
+  {
+    "slug": "repository",
+    "title": "Repository",
+    "number": "27",
+    "description": "Repository is a storage location where code, design assets, or documentation are stored and managed. In Design Systems, repositories ensure that all components, guidelines, and tokens are accessible and maintained consistently.",
+    "status": "Available in the Database",
+    "sources": "49 sources",
+    "related": [
+      {
+        "href": "/guides/design-system",
+        "label": "Design Systems"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/guides/design-token",
+        "label": "tokens"
+      },
+      {
+        "href": "/directories/repository",
+        "label": "Database"
+      }
+    ]
+  },
+  {
+    "slug": "responsive",
+    "title": "Responsive",
+    "number": "28",
+    "description": "Responsive design adapts layouts to various screen sizes and devices, providing an optimal user experience on mobile, tablet, and desktop. It uses breakpoints, fluid grids, and flexible images to ensure content adjusts dynamically.",
+    "status": "Available in the Database",
+    "sources": "20 sources",
+    "related": [
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      },
+      {
+        "href": "/directories/responsive",
+        "label": "Database"
+      }
+    ]
+  },
+  {
+    "slug": "single-source-of-truth",
+    "title": "Single Source of Truth",
+    "number": "29",
+    "description": "Single Source of Truth refers to having a centralized reference point for design or development assets. In a Design System, this ensures that all teams use consistent components, tokens, and guidelines, reducing inconsistencies.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/design-system",
+        "label": "Design System"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/guides/design-token",
+        "label": "tokens"
+      },
+      {
+        "href": "/guides/single-source-of-truth",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "slots",
+    "title": "Slots",
+    "number": "31",
+    "description": "Slots refer to placeholder areas within components that allow for content to be dynamically inserted. They offer flexibility, enabling the customization of reusable components without altering their core structure or functionality.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/component",
+        "label": "components"
+      }
+    ]
+  },
+  {
+    "slug": "spacing",
+    "title": "Spacing",
+    "number": "32",
+    "description": "Spacing refers to the use of padding, margins, and gaps between UI elements. Proper spacing ensures clarity, improves readability, and enhances the overall aesthetic and usability of a design, contributing to a balanced layout.",
+    "status": "Available in the Database",
+    "sources": "46 sources",
+    "related": [
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      },
+      {
+        "href": "/guides/layout",
+        "label": "layout"
+      },
+      {
+        "href": "/directories/spacing",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/spacing",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "states",
+    "title": "States",
+    "number": "33",
+    "description": "States are variations of UI components that indicate their behavior in different scenarios, such as hover, active, or disabled states. They provide users with visual feedback, improving interactivity and the overall user experience.",
+    "status": "Available in the Database",
+    "sources": "7 sources",
+    "related": [
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      },
+      {
+        "href": "/directories/states",
+        "label": "Database"
+      }
+    ]
+  },
+  {
+    "slug": "storybook",
+    "title": "Storybook",
+    "number": "34",
+    "description": "Storybook is an open-source tool for developing UI components in isolation. It allows designers and developers to create, view, and test individual components outside the application, ensuring reusability and consistency.",
+    "status": "Available in the Database",
+    "sources": "23 sources",
+    "related": [
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/directories/storybook",
+        "label": "Database"
+      }
+    ]
+  },
+  {
+    "slug": "style-guide",
+    "title": "Style guide",
+    "number": "35",
+    "description": "Style guide is a comprehensive document that outlines the rules for typography, color, icons, and other design elements. It ensures consistency across all user interfaces and reflects the brand’s visual identity.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/typography",
+        "label": "typography"
+      },
+      {
+        "href": "/guides/color",
+        "label": "color"
+      },
+      {
+        "href": "/guides/icons",
+        "label": "icons"
+      },
+      {
+        "href": "/guides/user-interface",
+        "label": "user interfaces"
+      }
+    ]
+  },
+  {
+    "slug": "system-architecture",
+    "title": "System architecture",
+    "number": "36",
+    "description": "System architecture in design refers to the overall structure of a Design System, including its components, tokens, and documentation. It provides a blueprint for how the system scales and integrates across teams and platforms.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/design-system",
+        "label": "Design System"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/guides/design-token",
+        "label": "tokens"
+      }
+    ]
+  },
+  {
+    "slug": "theming",
+    "title": "Theming",
+    "number": "37",
+    "description": "Theming refers to the application of specific styles, such as colors and typography, to alter the appearance of a UI while keeping the underlying structure intact. It allows for customization without changing the core components.",
+    "status": "Available in the Database",
+    "sources": "23 sources",
+    "related": [
+      {
+        "href": "/guides/color",
+        "label": "colors"
+      },
+      {
+        "href": "/guides/typography",
+        "label": "typography"
+      },
+      {
+        "href": "/guides/user-interface",
+        "label": "UI"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/directories/theming",
+        "label": "Database"
+      }
+    ]
+  },
+  {
+    "slug": "typography",
+    "title": "Typography",
+    "number": "38",
+    "description": "Typography refers to the style, arrangement, and appearance of text in a design. It plays a critical role in readability, visual hierarchy, and user experience, impacting how users perceive and interact with content.",
+    "status": "Available in the Database",
+    "sources": "69 sources",
+    "related": [
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      },
+      {
+        "href": "/directories/typography",
+        "label": "Database"
+      },
+      {
+        "href": "/guides/typography",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "ui-kit",
+    "title": "UI Kit",
+    "number": "39",
+    "description": "UI Kit is a collection of pre-designed UI elements, like buttons, text fields, and icons, that are reusable across projects. It provides a set of standardized components, enabling faster design and development while maintaining consistency.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/components/button",
+        "label": "buttons"
+      },
+      {
+        "href": "/components/text-field",
+        "label": "text fields"
+      },
+      {
+        "href": "/components/icon",
+        "label": "icons"
+      },
+      {
+        "href": "/guides/component",
+        "label": "components"
+      },
+      {
+        "href": "/guides/ui-kit",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "usability",
+    "title": "Usability",
+    "number": "40",
+    "description": "Usability measures how easily and efficiently users can interact with a product or system. It focuses on ease of use, user satisfaction, and error reduction, ensuring that users can achieve their goals with minimal friction.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/usability",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "user-centered-design",
+    "title": "User-centered design",
+    "number": "41",
+    "description": "User-centered design is a design approach that prioritizes the needs, behaviors, and goals of the user. It involves user research, prototyping, and testing to create intuitive, user-friendly products that solve real problems.",
+    "status": "",
+    "sources": null,
+    "related": []
+  },
+  {
+    "slug": "user-experience-(ux)",
+    "title": "User Experience (UX)",
+    "number": "42",
+    "description": "User experience (UX) encompasses all aspects of a user's interaction with a product, focusing on usability, functionality, and emotional satisfaction. A well-designed UX ensures users find value, efficiency, and enjoyment in the product.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      },
+      {
+        "href": "/guides/user-experience",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "user-interface-(ui)",
+    "title": "User Interface (UI)",
+    "number": "43",
+    "description": "User interface (UI) refers to the visual elements through which users interact with a product. It includes components like buttons, forms, and menus, focusing on aesthetics, usability, and user interaction.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/components/button",
+        "label": "buttons"
+      },
+      {
+        "href": "/components/form",
+        "label": "forms"
+      },
+      {
+        "href": "/components/menus",
+        "label": "menus"
+      },
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      },
+      {
+        "href": "/guides/user-interface",
+        "label": "Guides"
+      }
+    ]
+  },
+  {
+    "slug": "visual-hierarchy",
+    "title": "Visual hierarchy",
+    "number": "44",
+    "description": "Visual hierarchy organizes elements in a design by importance, guiding users' attention and helping them process information effectively. Through size, color, and spacing, designers prioritize key content and improve usability.",
+    "status": "",
+    "sources": null,
+    "related": [
+      {
+        "href": "/guides/color",
+        "label": "color"
+      },
+      {
+        "href": "/guides/spacing",
+        "label": "spacing"
+      },
+      {
+        "href": "/guides/usability",
+        "label": "usability"
+      }
+    ]
+  },
+  {
+    "slug": "voice-and-tone",
+    "title": "Voice and Tone",
+    "number": "45",
+    "description": "Voice and tone refers to the consistent personality of a brand, while tone changes based on context and audience. Together, they shape how users perceive the brand, influencing emotional engagement and the overall user experience.",
+    "status": "Available in the Database",
+    "sources": "40 sources",
+    "related": [
+      {
+        "href": "/guides/user-experience",
+        "label": "user experience"
+      },
+      {
+        "href": "/directories/voice-and-tone",
+        "label": "Database"
+      }
+    ]
+  },
+  {
+    "slug": "wireframes",
+    "title": "Wireframes",
+    "number": "46",
+    "description": "Wireframes are low-fidelity, simplified visual representations of a design's structure. They outline key elements like navigation, content layout, and functionality, serving as the foundation for the final visual design.",
+    "status": "",
+    "sources": null,
+    "related": []
+  }
+]
